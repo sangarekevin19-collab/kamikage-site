@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAMIKAGE — 62 produits digitaux | Bundles, formations & bonus</title>
+  <meta name="description" content="KAMIKAGE — 62 produits digitaux indépendants expliqués simplement : 5 bundles et templates, 53 formations en ligne et 4 bonus. À partir de 1 500 FCFA, paiement unique, sans abonnement.">
+  <meta name="theme-color" content="#fbf5ed">
+  <meta property="og:title" content="KAMIKAGE — 62 produits digitaux">
+  <meta property="og:description" content="62 produits digitaux prêts à l'emploi, avec une fiche illustrée et une explication simple pour chacun. Paiement unique, sans abonnement.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/hero-bg.webp">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preload" href="assets/fonts/Manrope-400-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/hero-bg.webp" as="image">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===== SVG SPRITE ===== -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.1 3.9A10 10 0 0 0 4.2 16.3L3 21l4.8-1.2A10 10 0 0 0 20.1 3.9ZM12 19.1c-1.5 0-3-.4-4.2-1.2l-.3-.2-2.9.7.8-2.8-.2-.3a8.1 8.1 0 1 1 6.8 3.8Zm4.5-6c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z" fill="currentColor"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 1 0-14 0c0 5 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.8c.5 4.8 2.4 6.7 7.2 7.2-4.8.5-6.7 2.4-7.2 7.2-.5-4.8-2.4-6.7-7.2-7.2 4.8-.5 6.7-2.4 7.2-7.2ZM19 16.5c.2 1.7.8 2.3 2.5 2.5-1.7.2-2.3.8-2.5 2.5-.2-1.7-.8-2.3-2.5-2.5 1.7-.2 2.3-.8 2.5-2.5Z" fill="currentColor"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.4 2.8 8 7 10 4.2-2 7-5.6 7-10V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 12 2.2 2.2L15.5 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16H8" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h4l2 2.2h7A2.5 2.5 0 0 1 21 9.7v7.8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5v-10Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <!-- ===== NAV ===== -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="brand-pill" href="#accueil" aria-label="KAMIKAGE — retour à l'accueil">
+        <span class="brand-pill__mark"><img src="assets/img/logo-eye.webp" alt="" width="42" height="42"></span>
+        <span class="brand-pill__word">KAMIKAGE<small>produits digitaux</small></span>
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="#catalogue">Catalogue</a>
+        <a href="produits.html#produits">Les produits</a>
+        <a href="portefolio.html">Mon portfolio</a>
+        <a href="#comparatif">Comparer</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="nav__actions">
+        <a class="btn btn-dark btn-sm nav__cta" href="produits.html#produits">Voir les 62 produits <span class="btn__dot"><svg><use href="#i-arrow"/></svg></span></a>
+        <button class="nav__burger" type="button" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileMenu"><svg><use href="#i-menu"/></svg></button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__backdrop" data-menu-close></div>
+    <aside class="mobile-menu__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <div class="mobile-menu__top">
+        <span class="brand-pill__word brand-pill__word--light">KAMIKAGE<small>produits digitaux</small></span>
+        <button class="icon-btn icon-btn--light" type="button" data-menu-close aria-label="Fermer le menu"><svg><use href="#i-close"/></svg></button>
+      </div>
+      <nav class="mobile-menu__nav" aria-label="Menu mobile">
+        <a href="#catalogue"><span>01</span>Le catalogue</a>
+        <a href="#en-bref"><span>02</span>Le catalogue en bref</a>
+        <a href="produits.html#produits"><span>03</span>Les 62 produits</a>
+        <a href="#methode"><span>04</span>Comment ça marche</a>
+        <a href="#comparatif"><span>05</span>Comparer</a>
+        <a href="#faq"><span>06</span>FAQ</a>
+        <a href="#guides"><span>07</span>Ressources gratuites</a>
+        <a href="portefolio.html"><span>08</span>Mon portfolio</a>
+      </nav>
+      <div class="mobile-menu__foot">
+        <a class="btn btn-yellow btn-block" href="produits.html#produits">Choisir mon produit <span class="btn__dot btn__dot--dark"><svg><use href="#i-arrow"/></svg></span></a>
+        <a class="mobile-menu__wa" href="https://wa.me/22664951815?text=Bonjour%20Kevin%2C%20j%27ai%20une%20question%20sur%20les%20produits%20digitaux%20KAMIKAGE." target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg> WhatsApp · +226 64 95 18 15</a>
+      </div>
+    </aside>
+  </div>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="accueil" aria-label="KAMIKAGE — produits digitaux tech">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__wash" aria-hidden="true"></div>
+      <div class="hero__grain" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow reveal">KAMIKAGE <i></i> PRODUITS DIGITAUX <i></i> 5 PRODUITS</p>
+          <h1 class="reveal">Des produits tech <span class="hero__mark">prêts à l'emploi</span><br>sans repartir de zéro.</h1>
+          <p class="hero__lead reveal">Bundles de développement, applications web, pages de vente, kits de design et livres sur le code. <strong>Tu télécharges, tu personnalises, tu livres.</strong></p>
+
+          <div class="style-tabs hero-tabs reveal" role="tablist" aria-label="Les 5 produits">
+            <button class="style-tab is-active" type="button" role="tab" aria-selected="true" data-category="developer">Développeur 1500+</button>
+            <button class="style-tab" type="button" role="tab" aria-selected="false" data-category="webapp">Applications Web</button>
+            <button class="style-tab" type="button" role="tab" aria-selected="false" data-category="landing">Landing Pages</button>
+            <button class="style-tab" type="button" role="tab" aria-selected="false" data-category="website">Design de Site</button>
+            <button class="style-tab" type="button" role="tab" aria-selected="false" data-category="ebooks">E-books Code</button>
+          </div>
+
+          <div class="hero__actions reveal">
+            <a class="btn btn-dark btn-lg" href="produits.html#produits">Voir les produits — dès 1 500 FCFA <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></a>
+            <a class="btn btn-ghost btn-lg" href="produits.html#produits"><span class="btn__play"><svg><use href="#i-arrow"/></svg></span> Voir les fiches illustrées</a>
+          </div>
+
+          <div class="hero__proof reveal">
+            <div class="avatar-stack" aria-hidden="true">
+              <img src="assets/img/kevin-portrait.webp" alt="">
+              <img src="assets/img/stickers/portrait_smile2.png" alt="">
+              <img src="assets/img/stickers/portrait_thumbs.png" alt="">
+            </div>
+            <p><strong>Produits indépendants</strong><span>Paiement unique par produit · Support WhatsApp direct</span></p>
+          </div>
+        </div>
+
+        <div class="hero__stage" id="heroStage" aria-live="polite">
+          <div class="stage__glow" aria-hidden="true"></div>
+          <div class="phone phone--left" data-phone="left"><div class="phone__screen"></div></div>
+          <div class="phone phone--center" data-phone="center"><div class="phone__screen"></div></div>
+          <div class="phone phone--right" data-phone="right"><div class="phone__screen"></div></div>
+          <div class="stage__caption"><span class="stage__live"></span> Aperçu du produit <strong id="stageCategoryName">Développeur 1500+</strong></div>
+        </div>
+
+        <figure class="hero__founder reveal">
+          <div class="founder-mini"><img src="assets/img/kevin/kevin-cream-shirt.webp" alt="Kevin SANGARE, fondateur de KAMIKAGE" width="300" height="300"></div>
+          <figcaption><strong>Kevin SANGARE</strong><span>Fondateur KAMIKAGE</span></figcaption>
+        </figure>
+
+        <img class="hero__sticker hero__sticker--rocket" src="assets/img/stickers/rocket.png" alt="" aria-hidden="true">
+        <img class="hero__sticker hero__sticker--laptop" src="assets/img/stickers/laptop.png" alt="" aria-hidden="true">
+        <img class="hero__sticker hero__sticker--robot" src="assets/img/stickers/robot.png" alt="" aria-hidden="true">
+        <img class="hero__sticker hero__sticker--folder" src="assets/img/stickers/folder.png" alt="" aria-hidden="true">
+      </div>
+    </section>
+
+    <!-- ===== MARQUEE PRODUITS ===== -->
+    <section class="logo-strip" aria-label="Ce que contient le catalogue KAMIKAGE">
+      <div class="container logo-strip__head">
+        <span class="eyebrow eyebrow--plain"><i></i> DES FICHIERS PRÊTS À UTILISER</span>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track" id="marqueeTrack">
+          <span class="logo-item"><i class="logo-badge logo-badge--next">1500</i> Ressources dev</span>
+          <span class="logo-item"><i class="logo-badge logo-badge--laravel">P1</i> Application web</span>
+          <span class="logo-item"><i class="logo-badge logo-badge--react">30+</i> Landing pages</span>
+          <span class="logo-item"><i class="logo-badge logo-badge--docker">Kit</i> Design de site</span>
+          <span class="logo-item"><i class="logo-badge logo-badge--linux">PDF</i> E-books de code</span>
+          <span class="logo-item"><i class="logo-badge logo-badge--git">✓</i> Code source inclus</span>
+          <span class="logo-item"><i class="logo-badge logo-badge--python">FR</i> Explications simples</span>
+          <span class="logo-item"><i class="logo-badge logo-badge--tailwind">1F</i> Paiement unique</span>
+          <span class="logo-item"><i class="logo-badge logo-badge--figma">IMG</i> Fiches illustrées</span>
+          <span class="logo-item"><i class="logo-badge logo-badge--pg">WA</i> Support WhatsApp</span>
+          <span class="logo-item"><i class="logo-badge logo-badge--notion">DL</i> Téléchargement direct</span>
+          <span class="logo-item"><i class="logo-badge logo-badge--n8n">∞</i> À personnaliser</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CATALOGUE / 5 PRODUITS ===== -->
+    <section class="section styles catalogue" id="catalogue">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--center"><i></i> LE CATALOGUE</p>
+          <h2>62 produits.<br><span class="orange">5 bundles, 53 formations, 4 bonus.</span></h2>
+          <p class="section-sub">Du code complet, des modèles de pages, des kits de design et des livres pour apprendre. Chaque produit s'achète seul, à son prix, et sa fiche t'explique tout simplement ce que tu reçois. Pas de pack imposé, pas d'abonnement.</p>
+        </header>
+
+        <div class="styles__grid catalogue__grid" id="catalogueGrid">
+          <!-- Cartes générées par JavaScript à partir du catalogue KAMIKAGE -->
+        </div>
+
+        <div class="catalogue__foot reveal">
+          <p><strong>62 produits indépendants.</strong> Tu choisis celui qui règle ton problème du moment, tu le paies une seule fois, tu le télécharges et tu le gardes. Aucun abonnement, aucun frais récurrent.</p>
+          <a class="btn btn-dark" href="produits.html#produits">Voir les fiches produits <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AUJOURD'HUI ===== -->
+    <section class="section aujourdhui" id="aujourdhui">
+      <div class="container aujourdhui__grid">
+        <div class="aujourdhui__copy reveal">
+          <p class="eyebrow"><i></i> LE VRAI PROBLÈME</p>
+          <h2>Tu sais livrer. Mais tu perds du temps à tout reconstruire.<br><span class="orange">Et le projet suivant arrive déjà.</span></h2>
+          <p class="aujourdhui__text">Une application à recoder, une page de vente à dessiner, un kit de design à assembler, un cours à préparer… Tu repars de zéro à chaque fois. KAMIKAGE te donne une base propre, expliquée et prête à personnaliser pour tes projets et ceux de tes clients.</p>
+          <ul class="cross-list">
+            <li><span><svg><use href="#i-close"/></svg></span> Pas envie de tout coder à la main</li>
+            <li><span><svg><use href="#i-close"/></svg></span> Pas le temps de dessiner 30 pages de vente</li>
+            <li><span><svg><use href="#i-close"/></svg></span> Pas de budget pour empiler les outils au mois</li>
+          </ul>
+          <a class="btn btn-dark" href="produits.html#produits">Voir les produits <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></a>
+        </div>
+
+        <div class="aujourdhui__art reveal" aria-hidden="true">
+          <div class="art-blob"></div>
+          <span class="art-dot art-dot--1"></span><span class="art-dot art-dot--2"></span><span class="art-dot art-dot--3"></span>
+          <!-- Illustration entrepreneuse / développeuse -->
+          <svg class="woman-svg" viewBox="0 0 360 520" role="img" aria-label="Illustration d'une entrepreneuse tech">
+            <defs>
+              <pattern id="waxPurple" width="34" height="34" patternUnits="userSpaceOnUse">
+                <rect width="34" height="34" fill="#6c3fa8"/>
+                <circle cx="8" cy="8" r="4" fill="#f4b23e"/><circle cx="25" cy="25" r="4" fill="#f4b23e"/>
+                <path d="M25 8h9v9h-9zM0 25h9v9H0z" fill="#e85d3a"/><circle cx="17" cy="17" r="2.2" fill="#f8dfb3"/>
+              </pattern>
+              <linearGradient id="skinW" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b4b2d"/><stop offset="1" stop-color="#5e2f1c"/></linearGradient>
+              <linearGradient id="wrapW" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7a23b"/><stop offset="1" stop-color="#e2572b"/></linearGradient>
+            </defs>
+            <ellipse cx="180" cy="500" rx="112" ry="14" fill="#3d1d0f" opacity=".12"/>
+            <path d="M122 214c-8 70-36 164-54 238-8 32 18 44 42 40 20 20 46 20 66 0 22 6 54-2 48-34-12-78-36-174-50-244Z" fill="url(#waxPurple)"/>
+            <path d="M134 222c6 86 18 176 34 264h30c-16-90-28-180-34-264Z" fill="#f4b23e" opacity=".22"/>
+            <path d="M142 476c-2 14-6 22-12 32h34l6-32Z" fill="#4a2416"/><path d="M208 476l6 32h34c-8-10-12-18-14-32Z" fill="#4a2416"/>
+            <path d="M128 506c-12 4-20 8-24 14h62v-12Z" fill="#2b160e"/><path d="M214 508v12h62c-6-6-14-10-26-14Z" fill="#2b160e"/>
+            <path d="M156 124h48v56c0 16-48 16-48 0Z" fill="#6d3821"/>
+            <path d="M112 214c8-34 34-48 68-48s62 14 70 48c8 32-14 42-34 42h-72c-20 0-40-10-32-42Z" fill="#f3b13e"/>
+            <path d="M112 214c12-24 34-36 64-38-22 14-36 34-40 62l-16 12c-14-10-14-24-8-36Z" fill="#ffd77e" opacity=".8"/>
+            <path d="M118 222c-22 6-40 30-36 56 4 28 30 46 52 40 12-4 8-20-4-24-12-4-18-14-16-26 2-12 10-20 16-26 8-8 0-22-12-20Z" fill="url(#skinW)"/>
+            <path d="M130 298c10 4 18 2 24-4-8-2-16-2-24 4Z" fill="#4e2716"/>
+            <path d="M240 222c22 6 40 28 38 54-2 26-24 46-48 42-12-2-10-18 2-22 14-4 22-12 22-24 0-12-8-20-14-26-8-8 0-26 0-24Z" fill="url(#skinW)"/>
+            <ellipse cx="180" cy="92" rx="42" ry="50" fill="url(#skinW)"/>
+            <path d="M144 74c-10-34 10-62 40-64 32-2 52 24 44 60-8-16-22-24-40-26-18-2-34 8-44 30Z" fill="#24120c"/>
+            <path d="M134 72c2-34 24-58 58-56 28 2 46 22 48 50-18-12-36-18-58-16-18 2-34 10-48 22Z" fill="url(#wrapW)"/>
+            <path d="M136 70c22-16 54-24 86-12-10-20-28-32-50-30-22 2-38 18-36 42Z" fill="#ffcf6b" opacity=".75"/>
+            <circle cx="224" cy="62" r="17" fill="#e2572b"/><circle cx="230" cy="54" r="8" fill="#ffb54f" opacity=".8"/>
+            <circle cx="138" cy="98" r="8" fill="#6d3821"/><circle cx="222" cy="98" r="8" fill="#6d3821"/>
+            <circle cx="136" cy="112" r="7" fill="none" stroke="#ffd21f" stroke-width="3"/><circle cx="224" cy="112" r="7" fill="none" stroke="#ffd21f" stroke-width="3"/>
+            <path d="M160 88c6-4 13-4 19 0M190 88c6-4 13-4 19 0" fill="none" stroke="#2b160e" stroke-width="3.5" stroke-linecap="round"/>
+            <ellipse cx="169" cy="98" rx="4.5" ry="5.5" fill="#1d0f0a"/><ellipse cx="201" cy="98" rx="4.5" ry="5.5" fill="#1d0f0a"/>
+            <circle cx="170.5" cy="96.5" r="1.4" fill="#fff"/><circle cx="202.5" cy="96.5" r="1.4" fill="#fff"/>
+            <path d="M180 100c-2 7-4 11-1 14 3 2 7 1 9-1" fill="none" stroke="#4e2716" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M166 122c9 8 20 8 29 0-4 12-25 12-29 0Z" fill="#7d2d25"/><path d="M168 123c9 4 18 4 26 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+            <path d="M256 270c14-2 28 8 30 22l4 44c2 12-10 20-22 20h-22l4-60c1-12 1-20 6-26Z" fill="#f4b23e"/>
+            <path d="M268 270c0-18 22-18 22 0" fill="none" stroke="#b06c1f" stroke-width="5" stroke-linecap="round"/>
+            <rect x="254" y="306" width="34" height="26" rx="8" fill="#e2572b" opacity=".85"/>
+            <!-- petit laptop dans la main -->
+            <rect x="62" y="292" width="62" height="40" rx="5" fill="#0c0c0d"/>
+            <rect x="67" y="297" width="52" height="28" rx="2" fill="#ffd21f"/>
+            <path d="M74 304h18M74 310h30M74 316h24" stroke="#0c0c0d" stroke-width="2" stroke-linecap="round"/>
+            <rect x="54" y="332" width="78" height="6" rx="3" fill="#2b2a29"/>
+          </svg>
+          <div class="art-note art-note--1">« Je le ferai après ce projet. »</div>
+          <div class="art-note art-note--2">Le projet suivant arrive toujours.</div>
+          <img class="art-sticker art-sticker--clock" src="assets/img/stickers/laptop.png" alt="">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LE CATALOGUE EN BREF ===== -->
+    <section class="section kit-brief" id="en-bref">
+      <div class="container">
+        <div class="brief-card reveal">
+          <div class="brief-card__glow" aria-hidden="true"></div>
+          <div class="brief-card__copy">
+            <p class="eyebrow eyebrow--light"><i></i> LE CATALOGUE KAMIKAGE, EN BREF</p>
+            <h2>62 produits indépendants. Un prix chacun.</h2>
+            <p>Pas d'abonnement, pas de pack imposé. Tu choisis le produit qui règle ton besoin du moment, tu lis sa fiche illustrée, tu le paies une seule fois, tu le télécharges et tu le personnalises. Les mises à jour du produit sont incluses.</p>
+            <div class="brief-tags">
+              <span><svg><use href="#i-check"/></svg> 62 produits</span>
+              <span><svg><use href="#i-check"/></svg> Fiches illustrées</span>
+              <span><svg><use href="#i-check"/></svg> Code source &amp; modèles</span>
+              <span><svg><use href="#i-check"/></svg> Explications en français</span>
+              <span><svg><use href="#i-check"/></svg> Paiement unique</span>
+              <span><svg><use href="#i-check"/></svg> Licence commerciale</span>
+            </div>
+          </div>
+          <div class="brief-card__offer">
+            <span class="brief-card__label">À PARTIR DE</span>
+            <div class="brief-price"><strong>1 500 <small>FCFA</small></strong></div>
+            <p>Paiement unique par produit. Pas d'abonnement.</p>
+            <a class="btn btn-yellow" href="produits.html#produits">Choisir mon produit <span class="btn__dot btn__dot--dark"><svg><use href="#i-arrow"/></svg></span></a>
+            <small>62 produits · fiches détaillées · à l'unité</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HISTOIRE ===== -->
+    <section class="section story" id="histoire">
+      <div class="container">
+        <div class="story__grid">
+          <div class="story__art reveal">
+            <span class="story__halo" aria-hidden="true"></span>
+            <img class="story__kevin story__kevin--framed" src="assets/img/kevin/kevin-terracotta-studio.webp" alt="Kevin SANGARE, fondateur de KAMIKAGE" width="520" height="486" loading="lazy">
+            <span class="story__badge"><img src="assets/img/logo-eye.webp" alt=""> KAMIKAGE · FONDATEUR</span>
+            <div class="quote-pill quote-pill--1"><span class="quote-pill__icon"><svg><use href="#i-code"/></svg></span><div><strong>Code testé</strong><small>Des bases que j'utilise vraiment.</small></div></div>
+            <div class="quote-pill quote-pill--2"><span class="quote-pill__icon quote-pill__icon--orange"><svg><use href="#i-folder"/></svg></span><div><strong>Docs en français</strong><small>README, schémas et guides clairs.</small></div></div>
+            <div class="quote-pill quote-pill--3"><span class="quote-pill__icon quote-pill__icon--blue"><svg><use href="#i-shield"/></svg></span><div><strong>Licence commerciale</strong><small>Pour tes projets et ceux de tes clients.</small></div></div>
+          </div>
+
+          <div class="story__copy reveal">
+            <p class="eyebrow"><i></i> COMMENT ÇA A COMMENCÉ</p>
+            <h2>J'ai passé des nuits à reconstruire les mêmes bases.<br><span class="orange">Aujourd'hui, je les package pour toi.</span></h2>
+            <blockquote>« Je ne vends pas des certificats ni des promesses. Je partage des fichiers que j'utilise, documentés, testés, et prêts à adapter à tes projets. »</blockquote>
+            <div class="story__author">
+              <img src="assets/img/kevin-portrait.webp" alt="Portrait de Kevin SANGARE">
+              <div><strong>Kevin SANGARE</strong><span>Fondateur de KAMIKAGE · Burkina Faso</span></div>
+            </div>
+            <a class="btn btn-dark" href="produits.html#produits">Voir les 62 produits <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3 GESTES ===== -->
+    <section class="section steps" id="methode">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--center"><i></i> TON PREMIER PAS</p>
+          <h2>Trois gestes,<br><span class="orange">et ton prochain projet démarre avec de l'avance.</span></h2>
+          <p class="section-sub">Pas besoin de tout acheter ni de tout apprendre. Tu choisis le fichier qui règle ton problème du moment, et tu avances.</p>
+        </header>
+
+        <div class="steps__grid">
+          <article class="step-card reveal">
+            <div class="step-card__top">
+              <span class="step-card__num">01</span>
+              <span class="step-card__icon"><img src="assets/img/stickers/folder.png" alt=""></span>
+            </div>
+            <h3>Choisis ton produit</h3>
+            <p>Un bundle de développement, une application web, un modèle de page de vente, un kit de design ou un livre sur le code. Tu commandes directement sur WhatsApp.</p>
+            <span class="step-card__meta">62 produits · à l'unité</span>
+          </article>
+
+          <article class="step-card reveal">
+            <div class="step-card__top">
+              <span class="step-card__num">02</span>
+              <span class="step-card__icon"><img src="assets/img/stickers/book.png" alt=""></span>
+            </div>
+            <h3>Télécharge et lis le README</h3>
+            <p>Tu reçois un lien propre, avec l'arborescence, les prérequis et un guide de démarrage pas à pas. Tout est en français.</p>
+            <span class="step-card__meta">Code source + documentation</span>
+          </article>
+
+          <article class="step-card reveal">
+            <div class="step-card__top">
+              <span class="step-card__num">03</span>
+              <span class="step-card__icon"><img src="assets/img/stickers/rocket.png" alt=""></span>
+            </div>
+            <h3>Personnalise et livre</h3>
+            <p>Tu remplaces la marque, tu adaptes le contenu, tu livres. La licence couvre tes projets et ceux de tes clients.</p>
+            <span class="step-card__meta">Prêt à livrer</span>
+          </article>
+        </div>
+
+        <div class="steps__note reveal">
+          <span class="steps__note-icon"><svg><use href="#i-spark"/></svg></span>
+          <p><strong>Pas d'abonnement. Pas de formation interminable.</strong> Des fichiers, une documentation claire et un support direct si tu bloques.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FICHIERS / BOÎTE ===== -->
+    <section class="section files" id="fichiers">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--center"><i></i> 01 — CE QUE TU TÉLÉCHARGES</p>
+          <h2>Pas une promesse.<br><span class="orange">Des fichiers prêts à l'emploi.</span></h2>
+          <p class="section-sub">Chaque produit est livré dans un dossier propre : code source, README, schémas, exemples et licence. Tu n'as plus qu'à adapter.</p>
+        </header>
+
+        <div class="kitbox reveal" aria-label="Organisation du catalogue KAMIKAGE">
+          <div class="kitbox__pill kitbox__pill--1"><span><svg><use href="#i-check"/></svg></span> 1500+ ressources développeur</div>
+          <div class="kitbox__pill kitbox__pill--2"><span><svg><use href="#i-check"/></svg></span> Code d'application web complet</div>
+          <div class="kitbox__pill kitbox__pill--3"><span><svg><use href="#i-check"/></svg></span> 30+ modèles de landing page</div>
+          <div class="kitbox__pill kitbox__pill--4"><span><svg><use href="#i-check"/></svg></span> Kits de design &amp; tutoriels</div>
+          <div class="kitbox__pill kitbox__pill--5"><span><svg><use href="#i-check"/></svg></span> Livres numériques sur le code</div>
+          <div class="kitbox__pill kitbox__pill--6"><span><svg><use href="#i-check"/></svg></span> Fiches illustrées en français</div>
+
+          <div class="kitbox__stage">
+            <div class="kitbox__burst" aria-hidden="true"></div>
+            <div class="box-lid" aria-hidden="true"><span>KAMIKAGE</span><small>DIGITAL LIBRARY</small></div>
+            <img class="box-kevin" src="assets/img/kevin-cutout.webp" alt="Kevin SANGARE, fondateur de KAMIKAGE" width="520" height="486">
+            <div class="box-front">
+              <div class="box-front__side"></div>
+              <div class="box-front__face">
+                <span class="box-front__brand">KAMIKAGE</span>
+                <strong>DIGITAL<br>LIBRARY</strong>
+                <small>5 produits · code source &amp; modèles</small>
+              </div>
+              <div class="box-front__edge"></div>
+            </div>
+            <img class="kitbox__sticker kitbox__sticker--rocket" src="assets/img/stickers/rocket.png" alt="" aria-hidden="true">
+            <img class="kitbox__sticker kitbox__sticker--laptop" src="assets/img/stickers/laptop.png" alt="" aria-hidden="true">
+            <img class="kitbox__sticker kitbox__sticker--folder" src="assets/img/stickers/folder.png" alt="" aria-hidden="true">
+            <img class="kitbox__sticker kitbox__sticker--robot" src="assets/img/stickers/robot.png" alt="" aria-hidden="true">
+            <img class="kitbox__sticker kitbox__sticker--cloud" src="assets/img/stickers/cloud.png" alt="" aria-hidden="true">
+          </div>
+        </div>
+
+        <div class="files__panels">
+          <article class="dark-panel reveal">
+            <div class="dark-panel__head">
+              <span class="dark-panel__icon"><svg><use href="#i-copy"/></svg></span>
+              <span class="eyebrow eyebrow--light">LE README QUI ACCOMPAGNE CHAQUE PRODUIT</span>
+            </div>
+            <h3>Un projet complet, ligne par ligne.</h3>
+            <p>Objectif, prérequis, installation, personnalisation, licence. Tu ouvres le README, tu sais exactement quoi faire.</p>
+            <div class="doc-sheet" aria-hidden="true">
+              <div class="doc-sheet__top"><span></span><span></span><span></span><b>projet/README.md</b></div>
+              <div class="doc-line"><i>01</i><span class="c-yellow"># OBJECTIF</span><em>Un dossier clair, prêt à personnaliser</em></div>
+              <div class="doc-line"><i>02</i><span class="c-orange">## CE QU'IL Y A DEDANS</span><em>Code, modèles, réglages et assets</em></div>
+              <div class="doc-line"><i>03</i><span class="c-blue">## INSTALLATION</span><em>Étape par étape, en français</em></div>
+              <div class="doc-line"><i>04</i><span class="c-green">## PERSONNALISATION</span><em>Titre, couleurs, textes, images</em></div>
+              <div class="doc-line doc-line--done"><i>✓</i><span>PRÊT À LIVRER</span></div>
+            </div>
+          </article>
+
+          <article class="dark-panel reveal">
+            <div class="dark-panel__head">
+              <span class="dark-panel__icon"><svg><use href="#i-folder"/></svg></span>
+              <span class="eyebrow eyebrow--light">LE DOSSIER, SANS SURPRISE</span>
+            </div>
+            <h3>Tout est rangé par catégorie.</h3>
+            <p>Tu ouvres le dossier, tu trouves le fichier, tu l'utilises. Chaque produit a son propre sous-dossier et son README.</p>
+            <div class="tree" aria-hidden="true">
+              <div class="tree__root"><span class="tree__folder"></span><b>KAMIKAGE_CATALOGUE</b></div>
+              <div class="tree__branch">
+                <div><span class="tree__folder tree__folder--open"></span><b>01_DEVELOPPEUR_1500</b><small>code · modèles · scripts</small></div>
+                <div><span class="tree__folder"></span><b>02_APPLICATION_WEB</b><small>partie 1 · partie 2 · guide</small></div>
+                <div><span class="tree__folder"></span><b>03_LANDING_PAGE</b><small>30+ modèles · checklists</small></div>
+                <div><span class="tree__folder"></span><b>04_DESIGN_DE_SITE</b><small>kit library · templates · tutos</small></div>
+                <div><span class="tree__folder tree__folder--yellow"></span><b>05_EBOOKS_PROGRAMMATION</b><small>livres · exemples de code</small></div>
+                <div><span class="tree__folder tree__folder--blue"></span><b>GUIDE_DE_DEMARRAGE.md</b><small>par où commencer</small></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== APERÇU DES FICHES PRODUIT (PAGE SECONDAIRE) ===== -->
+    <section class="section lessons" id="produits">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--center"><i></i> 02 — LES FICHES PRODUIT</p>
+          <h2>62 produits.<br><span class="orange">Chacun avec sa fiche illustrée, sur une page dédiée.</span></h2>
+          <p class="section-sub">Chaque produit a son propre modèle et une explication simple pour que tu comprennes tout avant d'acheter. Les 5 bundles et templates sont présentés ici, et les 53 formations + 4 bonus sur la page produits.</p>
+        </header>
+
+        <div class="teaser-grid" id="productTeasers">
+          <a class="teaser-card reveal" href="produits.html#prod-developer">
+            <span class="teaser-card__num">01</span>
+            <img src="assets/img/products/developer-bundle.svg" alt="Illustration du Bundle Développeur Illimité" width="800" height="560" loading="lazy">
+            <div class="teaser-card__body"><h3>Bundle Développeur Illimité</h3><p>Plus de 1 500 fichiers pour créer sans tout refaire.</p><div><b>5 000 FCFA</b><span>Ouvrir la fiche <svg><use href="#i-arrow-up"/></svg></span></div></div>
+          </a>
+          <a class="teaser-card reveal" href="produits.html#prod-webapp">
+            <span class="teaser-card__num">02</span>
+            <img src="assets/img/products/web-application-bundle.svg" alt="Illustration du Bundle d'Applications Web" width="800" height="560" loading="lazy">
+            <div class="teaser-card__body"><h3>Bundle d'Applications Web</h3><p>Le code complet d'une application, en deux boîtes.</p><div><b>4 000 FCFA</b><span>Ouvrir la fiche <svg><use href="#i-arrow-up"/></svg></span></div></div>
+          </a>
+          <a class="teaser-card reveal" href="produits.html#prod-landing">
+            <span class="teaser-card__num">03</span>
+            <img src="assets/img/products/landing-page.svg" alt="Illustration du Template de Landing Page Premium" width="800" height="560" loading="lazy">
+            <div class="teaser-card__body"><h3>Landing Page Premium</h3><p>Plus de 30 pages de vente prêtes à personnaliser.</p><div><b>3 500 FCFA</b><span>Ouvrir la fiche <svg><use href="#i-arrow-up"/></svg></span></div></div>
+          </a>
+          <a class="teaser-card reveal" href="produits.html#prod-website">
+            <span class="teaser-card__num">04</span>
+            <img src="assets/img/products/website-design.svg" alt="Illustration du Template de Design de Site Web Premium" width="800" height="560" loading="lazy">
+            <div class="teaser-card__body"><h3>Design de Site Web Premium</h3><p>Des kits complets et des tutoriels pour dessiner ton site.</p><div><b>4 500 FCFA</b><span>Ouvrir la fiche <svg><use href="#i-arrow-up"/></svg></span></div></div>
+          </a>
+          <a class="teaser-card reveal" href="produits.html#prod-ebooks">
+            <span class="teaser-card__num">05</span>
+            <img src="assets/img/products/ebooks.svg" alt="Illustration du Bundle d'E-books de Programmation" width="800" height="560" loading="lazy">
+            <div class="teaser-card__body"><h3>E-books de Programmation</h3><p>Des livres simples pour apprendre le code à ton rythme.</p><div><b>2 500 FCFA</b><span>Ouvrir la fiche <svg><use href="#i-arrow-up"/></svg></span></div></div>
+          </a>
+        </div>
+
+        <div class="lessons__cta reveal">
+          <p><strong>Et 57 fiches de plus :</strong><span>53 formations et 4 bonus t'attendent juste en dessous sur la page produits, avec la même explication simple et un bouton « Acheter » en bas de chaque fiche. <a href="produits.html#formations">Voir les 53 formations &amp; 4 bonus →</a></span></p>
+        </div>
+
+        <div class="lessons__cta reveal">
+          <p><strong>Un doute sur le produit qu'il te faut ?</strong><span>Décris-moi ton besoin sur WhatsApp : je te dis quel fichier te fera gagner le plus de temps, sans te vendre le reste.</span></p>
+          <a class="btn btn-dark" href="https://wa.me/22664951815?text=Bonjour%20Kevin%2C%20je%20ne%20sais%20pas%20quel%20produit%20choisir.%20Voici%20mon%20besoin%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg> Demander conseil</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COMPARATIF ===== -->
+    <section class="section compare" id="comparatif">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--center"><i></i> 03 — COMPARÉ À CE QUE TU FERAIS SINON</p>
+          <h2>Chaque option a son prix.<br><span class="orange">Celle-ci aussi.</span></h2>
+          <p class="section-sub">Tout reconstruire, payer un freelance ou empiler les outils au mois : regarde la colonne qui te ressemble.</p>
+        </header>
+
+        <div class="compare__wrap reveal">
+          <div class="compare__scroll">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col"><span class="sr-only">Critère</span></th>
+                  <th scope="col">Faire seul</th>
+                  <th scope="col">Freelance / agence</th>
+                  <th scope="col">Outils au mois</th>
+                  <th scope="col" class="is-kami"><span class="compare__brand"><img src="assets/img/logo-eye.webp" alt=""> KAMIKAGE</span><strong>À l'unité</strong></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Temps avant de livrer</th><td>Des jours à recoder</td><td>3 à 10 jours</td><td>Des semaines à comparer</td><td class="is-kami"><svg><use href="#i-check"/></svg> Quelques minutes</td></tr>
+                <tr><th scope="row">Coût de départ</th><td>Gratuit… en apparence</td><td>150 000 F et plus</td><td>15 000 à 40 000 F / mois</td><td class="is-kami"><svg><use href="#i-check"/></svg> 1 500 à 5 000 F une fois</td></tr>
+                <tr><th scope="row">Code source &amp; fichiers</th><td>À écrire soi-même</td><td>Souvent propriétaire</td><td>Dispersés, formats différents</td><td class="is-kami"><svg><use href="#i-check"/></svg> Code source inclus</td></tr>
+                <tr><th scope="row">Documentation</th><td>À rédiger</td><td>Inégale</td><td>Éparpillée</td><td class="is-kami"><svg><use href="#i-check"/></svg> README + guides en français</td></tr>
+                <tr><th scope="row">Paiement</th><td>—</td><td>Facturé à la mission</td><td>Chaque mois, sans fin</td><td class="is-kami"><svg><use href="#i-check"/></svg> Une fois par produit</td></tr>
+                <tr><th scope="row">Licence commerciale</th><td>À vérifier</td><td>Négociée</td><td>Souvent limitée</td><td class="is-kami"><svg><use href="#i-check"/></svg> Projets perso + clients</td></tr>
+                <tr><th scope="row">Support</th><td>Aucun</td><td>Par contrat</td><td>Par ticket</td><td class="is-kami"><svg><use href="#i-check"/></svg> WhatsApp direct</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="compare__hint">Fais défiler le tableau pour voir toutes les colonnes <svg><use href="#i-arrow"/></svg></p>
+        </div>
+
+        <p class="compare__note reveal">Un prix par produit, payé une seule fois. Pas d'abonnement, pas de frais cachés. <a class="link-inline" href="produits.html#produits">Choisir mon produit</a></p>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section faq" id="faq">
+      <div class="container container--narrow">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--center"><i></i> 04 — LES QUESTIONS QU'ON ME POSE</p>
+          <h2>Les questions qu'on me pose.<br><span class="orange">Les réponses, sans détour.</span></h2>
+        </header>
+
+        <div class="faq__list reveal">
+          <details class="faq-item" open>
+            <summary><span class="faq-item__q">Que contient le catalogue KAMIKAGE ?</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Le Bundle Développeur Illimité (plus de 1 500 ressources), le Bundle d'Applications Web (code complet en deux parties), le Template de Landing Page Premium (plus de 30 modèles), le Template de Design de Site Web Premium (kits et tutoriels) et le Bundle d'E-books de Programmation. Puis 53 formations en ligne (IA, marketing, 3D, montage vidéo, sites web, informatique, business) et 4 bonus. Chaque produit et chaque formation a sa propre fiche illustrée sur <a href="produits.html#produits">la page produits</a>.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-item__q">Puis-je acheter un seul produit, sans pack ni abonnement ?</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Oui, et c'est le seul fonctionnement de KAMIKAGE. Chaque produit s'achète à l'unité, à son propre prix (de 1 500 à 5 000 FCFA), en paiement unique. Il n'y a ni abonnement, ni pack obligatoire, ni frais récurrents : tu paies une fois, tu reçois le produit et ses mises à jour.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-item__q">Comment savoir ce que contient vraiment un produit ?</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Ouvre sa fiche sur la page produits : tu vois une image, la liste de ce que tu reçois et une explication simple, écrite pour que tout le monde comprenne, même sans être un expert. Si tu as encore une question, écris-moi sur WhatsApp.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-item__q">Puis-je utiliser les fichiers pour mes clients ?</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Oui. La licence commerciale couvre tes projets personnels et ceux de tes clients. Tu ne peux pas revendre, partager ou redistribuer les fichiers tels quels, ni les intégrer dans un catalogue concurrent.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-item__q">Faut-il déjà savoir programmer ?</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Pour les bundles de code et de design, il faut savoir ouvrir et modifier des fichiers sur un ordinateur. Pour les e-books, tu peux partir de zéro : les explications vont étape par étape. Chaque fiche te dit ce dont tu as besoin avant d'acheter.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="faq-item__q">Comment je reçois ma commande, et si je bloque ?</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Aucun lien de ressource n'est visible sur le site avant l'achat. Le paiement s'effectue sur la fenêtre sécurisée de Chariow directement depuis notre page (Mobile Money ou carte selon ton pays) : dès que Chariow confirme le paiement, ton accès au produit est délivré automatiquement sur la page de confirmation et dans ton espace client Chariow, avec le lien privé de ton dossier. Si un fichier ne s'ouvre pas ou si tu bloques à l'installation, écris-moi sur WhatsApp : on débloque la situation ensemble.</p></div>
+          </details>
+        </div>
+
+        <p class="faq__more reveal">Une autre question ? <a href="https://wa.me/22664951815?text=Bonjour%20Kevin%2C%20j%27ai%20une%20question%20sur%20les%20produits%20digitaux%20KAMIKAGE." target="_blank" rel="noopener">Écris-moi sur WhatsApp <svg><use href="#i-arrow-up"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- ===== OFFRE ===== -->
+    <section class="section offer" id="offre">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--center"><i></i> LA PROCHAINE LIVRAISON</p>
+          <h2>Ta prochaine livraison,<br><span class="orange">tu la fais avec de l'avance.</span></h2>
+          <p class="section-sub">Ou tu continues à recoder les mêmes bases, à chercher le bon template et à rédiger tes docs à minuit. Le catalogue KAMIKAGE sert à démarrer plus vite.</p>
+        </header>
+
+        <div class="offer-card reveal">
+          <div class="offer-card__glow" aria-hidden="true"></div>
+          <div class="offer-card__left">
+            <p class="eyebrow eyebrow--light"><i></i> PAIEMENT UNIQUE PAR PRODUIT · PAS D'ABONNEMENT</p>
+            <div class="offer-price">
+              <span class="from">dès</span>
+              <strong>1 500</strong>
+              <span class="cur">FCFA</span>
+            </div>
+            <a class="btn btn-yellow btn-lg" href="produits.html#produits">Choisir mon produit <span class="btn__dot btn__dot--dark"><svg><use href="#i-arrow"/></svg></span></a>
+            <p class="offer-note">Un produit = un paiement unique sécurisé via Chariow. Pas de remboursement — à la place, <strong>une séance de déblocage si tu bloques.</strong></p>
+          </div>
+
+          <ul class="offer-list">
+            <li><span>→</span><p><strong>Tu achètes uniquement le produit dont tu as besoin :</strong> bundle développeur, application web, modèle de page de vente, kit de design ou e-books de code. De 1 500 à 5 000 FCFA selon le produit.</p></li>
+            <li><span>→</span><p><strong>Pas d'abonnement, pas de pack imposé :</strong> tu paies une seule fois, tu n'as rien à renouveler, et les mises à jour du produit sont incluses.</p></li>
+            <li><span>→</span><p><strong>Une fiche simple et illustrée pour chaque produit :</strong> tu vois ce que tu reçois avant de cliquer sur « Acheter ».</p></li>
+            <li><span>→</span><p><strong>Tu reçois ton lien de téléchargement par e-mail et WhatsApp,</strong> dès la validation du paiement.</p></li>
+            <li><span>→</span><p><strong>Fichiers éditables, explications en français et licence commerciale</strong> pour tes projets et ceux de tes clients.</p></li>
+          </ul>
+        </div>
+
+        <div class="offer-trust reveal">
+          <div><span><svg><use href="#i-shield"/></svg></span><p><strong>Paiement sécurisé Chariow</strong><small>Mobile Money &amp; cartes bancaires</small></p></div>
+          <div><span><svg><use href="#i-whatsapp"/></svg></span><p><strong>Support WhatsApp direct</strong><small>Kevin te répond lui-même</small></p></div>
+          <div><span><svg><use href="#i-download"/></svg></span><p><strong>Téléchargement immédiat</strong><small>Lien envoyé après validation</small></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RESSOURCES GRATUITES ===== -->
+    <section class="section guides" id="guides">
+      <div class="container">
+        <div class="guides-card reveal">
+          <div class="guides-card__copy">
+            <h2>Pas prêt aujourd'hui ?<br><span class="orange">Prends les ressources, elles sont gratuites.</span></h2>
+            <p>Cinq ressources pratiques : checklist d'audit pour PME, template de README, cheat sheet Git &amp; Docker, 10 prompts pour développeurs et guide pour réussir un CTF en équipe. Tu les reçois par e-mail, tu ne paies rien, et tu découvres la qualité KAMIKAGE avant de commander.</p>
+
+            <form class="guides-form" id="guidesForm" novalidate>
+              <div class="guides-form__fields">
+                <label class="sr-only" for="guideName">Ton prénom</label>
+                <input id="guideName" name="name" type="text" placeholder="Ton prénom" autocomplete="given-name" required>
+                <label class="sr-only" for="guideEmail">Ton e-mail</label>
+                <input id="guideEmail" name="email" type="email" placeholder="Ton e-mail" autocomplete="email" required>
+              </div>
+              <button class="btn btn-dark btn-block" type="submit">Recevoir les 5 ressources <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></button>
+              <p class="form-error" id="guidesError" role="alert" hidden></p>
+            </form>
+
+            <div class="guides-success" id="guidesSuccess" hidden>
+              <div class="guides-success__icon"><svg><use href="#i-check"/></svg></div>
+              <div>
+                <strong id="guidesSuccessTitle">C'est prêt, tes ressources t'attendent.</strong>
+                <p>Télécharge le PDF tout de suite, ou demande-le-moi sur WhatsApp / par e-mail.</p>
+                <div class="guides-success__actions">
+                  <a class="btn btn-dark btn-sm" href="assets/guides/guide-kamikage.pdf" download="Ressources-KAMIKAGE-tech.pdf"><svg><use href="#i-download"/></svg> Télécharger le PDF</a>
+                  <a class="btn btn-outline btn-sm" id="guidesWaLink" href="https://wa.me/22664951815" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg> WhatsApp</a>
+                  <a class="btn btn-outline btn-sm" id="guidesMailLink" href="mailto:sangarekevin001@gmail.com"><svg><use href="#i-mail"/></svg> E-mail</a>
+                </div>
+              </div>
+            </div>
+
+            <p class="guides-note">Un e-mail, c'est tout. Tu peux te désinscrire en un clic, et je ne revends rien à personne.</p>
+          </div>
+
+          <div class="guides-card__art" aria-hidden="true">
+            <span class="guides-card__glow"></span>
+            <!-- Illustration duo -->
+            <svg class="duo-svg" viewBox="0 0 420 470" role="img" aria-label="Deux entrepreneurs tech souriants">
+              <defs>
+                <pattern id="waxSkirt" width="26" height="26" patternUnits="userSpaceOnUse">
+                  <rect width="26" height="26" fill="#8b5a2b"/><circle cx="6" cy="6" r="3" fill="#f4b23e"/><circle cx="19" cy="19" r="3" fill="#f4b23e"/><path d="M19 6h7v7h-7zM0 19h7v7H0z" fill="#e2572b"/>
+                </pattern>
+                <pattern id="dotsGreen" width="14" height="14" patternUnits="userSpaceOnUse">
+                  <rect width="14" height="14" fill="#2f9e6b"/><circle cx="4" cy="4" r="2.4" fill="#f7f0df"/><circle cx="11" cy="11" r="2.4" fill="#f7f0df"/>
+                </pattern>
+                <linearGradient id="skinD" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a4429"/><stop offset="1" stop-color="#4d2818"/></linearGradient>
+              </defs>
+              <ellipse cx="210" cy="454" rx="150" ry="12" fill="#1c2a3a" opacity=".12"/>
+              <!-- FEMME -->
+              <g>
+                <path d="M82 446c-2 8-6 12-12 16h38l4-16Z" fill="#3a1e12"/><path d="M64 458c-8 4-10 8-10 12h64v-10Z" fill="#24130c"/>
+                <path d="M92 298c-8 42-18 92-22 144-2 12 10 16 18 14 14 6 28 6 42 0 10 4 24-2 22-14-4-52-14-102-22-144Z" fill="url(#waxSkirt)"/>
+                <path d="M76 228c4-26 22-36 44-36s40 10 44 36l-8 74c-24 8-48 8-72 0Z" fill="#f1c27d"/>
+                <path d="M92 224c8-10 20-16 34-16-10 10-16 22-18 38l-20 8c0-12 0-22 4-30Z" fill="#ffe0a8" opacity=".8"/>
+                <path d="M78 230c-12 6-18 26-18 56 0 24 2 42 6 56 2 8 12 8 14 0 2-18 2-42 4-62 2-18 4-34 8-44 4-10-6-12-14-6Z" fill="url(#skinD)"/>
+                <path d="M162 230c12 6 18 26 18 56 0 24-2 42-6 56-2 8-12 8-14 0-2-18-2-42-4-62-2-18-4-34-8-44-4-10 6-12 14-6Z" fill="url(#skinD)"/>
+                <circle cx="74" cy="400" r="9" fill="#5a301d"/><circle cx="168" cy="400" r="9" fill="#5a301d"/>
+                <path d="M106 186h28v30c0 10-28 10-28 0Z" fill="#5a301d"/>
+                <ellipse cx="120" cy="156" rx="30" ry="35" fill="url(#skinD)"/>
+                <path d="M94 138c2-24 18-38 40-34 16 3 26 16 26 34-12-8-24-12-38-10-10 2-20 6-28 10Z" fill="#2a160e"/>
+                <path d="M88 138c0-26 16-44 38-44 22 0 36 18 36 42-14-10-28-14-44-12-12 2-22 6-30 14Z" fill="url(#dotsGreen)"/>
+                <circle cx="158" cy="102" r="12" fill="url(#dotsGreen)"/><circle cx="164" cy="96" r="6" fill="#6fcf9a" opacity=".8"/>
+                <circle cx="90" cy="158" r="6" fill="#5a301d"/><circle cx="150" cy="158" r="6" fill="#5a301d"/>
+                <circle cx="90" cy="168" r="5" fill="none" stroke="#f4b23e" stroke-width="2.4"/><circle cx="150" cy="168" r="5" fill="none" stroke="#f4b23e" stroke-width="2.4"/>
+                <path d="M104 150c4-3 9-3 13 0M124 150c4-3 9-3 13 0" fill="none" stroke="#24130c" stroke-width="2.8" stroke-linecap="round"/>
+                <ellipse cx="110" cy="158" rx="3.2" ry="4" fill="#180c07"/><ellipse cx="130" cy="158" rx="3.2" ry="4" fill="#180c07"/>
+                <path d="M120 160c-1 5-2 8 0 10 2 1 4 1 6 0" fill="none" stroke="#3a1e12" stroke-width="2" stroke-linecap="round"/>
+                <path d="M110 176c6 6 14 6 20 0-3 9-17 9-20 0Z" fill="#7d2d25"/><path d="M112 177c5 3 11 3 16 0" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M106 212c9 8 20 8 28 0" fill="none" stroke="#f4b23e" stroke-width="3" stroke-linecap="round"/>
+              </g>
+              <!-- HOMME -->
+              <g>
+                <path d="M268 440l-2 20h34l-2-20Z" fill="#2b2b2b"/><path d="M250 460v10h58v-10Z" fill="#161616"/>
+                <path d="M330 440l2 20h-34l2-20Z" fill="#2b2b2b"/><path d="M332 460v10h58v-10Z" fill="#161616"/>
+                <path d="M268 314c-4 44-6 88-4 130h34l6-84 6 84h34c2-42 0-86-4-130Z" fill="#7b8088"/>
+                <path d="M292 322v122h6l6-84 6 84h6V322Z" fill="#62676f" opacity=".7"/>
+                <path d="M258 226c6-24 24-34 48-34s42 10 48 34l-8 94c-26 10-54 10-80 0Z" fill="#cfe3f4"/>
+                <path d="M278 226c10-8 20-12 28-12s18 4 28 12l-6 40-22 12-22-12Z" fill="#eef6fc"/>
+                <path d="M306 214v74" stroke="#9ab6cd" stroke-width="2"/><circle cx="306" cy="240" r="2.4" fill="#6c8aa5"/><circle cx="306" cy="262" r="2.4" fill="#6c8aa5"/>
+                <path d="M258 230c-12 8-18 28-18 58 0 26 2 44 6 58 2 8 12 8 14 0 2-20 2-44 4-64 2-18 4-34 8-44 4-10-6-12-14-8Z" fill="url(#skinD)"/>
+                <path d="M354 230c12 8 18 28 18 58 0 26-2 44-6 58-2 8-12 8-14 0-2-20-2-44-4-64-2-18-4-34-8-44-4-10 6-12 14-8Z" fill="url(#skinD)"/>
+                <circle cx="252" cy="400" r="9" fill="#5a301d"/><circle cx="360" cy="400" r="9" fill="#5a301d"/>
+                <path d="M292 186h28v30c0 10-28 10-28 0Z" fill="#5a301d"/>
+                <ellipse cx="306" cy="158" rx="30" ry="35" fill="url(#skinD)"/>
+                <path d="M280 140c2-22 18-36 38-32 16 3 26 14 26 32-12-8-24-10-36-8-10 2-20 4-28 8Z" fill="#1f120b"/>
+                <path d="M274 140c0-26 16-42 36-42 20 0 34 16 34 40-12-8-24-12-38-10-12 2-22 6-32 12Z" fill="#1f4f8f"/>
+                <path d="M270 138c20-8 48-8 76 0 6 2 6 10-2 10-24-4-48-4-70 0-8 0-10-8-4-10Z" fill="#163b6c"/><circle cx="306" cy="108" r="5" fill="#f4b23e"/>
+                <circle cx="276" cy="160" r="6" fill="#5a301d"/><circle cx="336" cy="160" r="6" fill="#5a301d"/>
+                <path d="M290 152c4-3 9-3 13 0M314 152c4-3 9-3 13 0" fill="none" stroke="#24130c" stroke-width="2.8" stroke-linecap="round"/>
+                <ellipse cx="296" cy="160" rx="3.2" ry="4" fill="#180c07"/><ellipse cx="316" cy="160" rx="3.2" ry="4" fill="#180c07"/>
+                <path d="M306 162c-1 5-2 8 0 10 2 1 4 1 6 0" fill="none" stroke="#3a1e12" stroke-width="2" stroke-linecap="round"/>
+                <path d="M294 176c8 7 20 7 28 0-4 10-24 10-28 0Z" fill="#f7f0df"/><path d="M294 176c8 4 20 4 28 0" fill="none" stroke="#24130c" stroke-width="2.4" stroke-linecap="round"/>
+              </g>
+            </svg>
+            <span class="guides-tag"><span>5</span> ressources tech · offertes</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="footer__logo" href="#accueil" aria-label="KAMIKAGE — accueil">
+          <span class="footer__logo-mark"><img src="assets/img/logo-eye.webp" alt="" width="48" height="48"></span>
+          <span>KAMIKAGE<small>produits digitaux</small></span>
+        </a>
+        <p>KAMIKAGE conçoit des produits digitaux prêts à l'emploi pour les développeurs, les créateurs de sites et les entrepreneurs en Afrique. Des fichiers propres, expliqués simplement, à adapter et à livrer.</p>
+        <span class="footer__badge"><i></i> Conçu au Burkina Faso · Pensé pour l'Afrique</span>
+      </div>
+
+      <div class="footer__col">
+        <h3>ME CONTACTER</h3>
+        <ul class="footer__contact">
+          <li><span><svg><use href="#i-whatsapp"/></svg></span><div><small>WhatsApp</small><a href="https://wa.me/22664951815?text=Bonjour%20Kevin%2C%20je%20viens%20du%20site%20KAMIKAGE." target="_blank" rel="noopener">+226 64 95 18 15</a></div></li>
+          <li><span><svg><use href="#i-mail"/></svg></span><div><small>E-mail</small><a href="mailto:sangarekevin001@gmail.com">sangarekevin001@gmail.com</a></div></li>
+          <li><span><svg><use href="#i-pin"/></svg></span><div><small>Fondateur</small><strong>Kevin SANGARE</strong></div></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>LES PRODUITS</h3>
+        <ul class="footer__links">
+          <li><a href="produits.html#prod-developer">Bundle Développeur Illimité <span>5 000 F</span></a></li>
+          <li><a href="produits.html#prod-webapp">Bundle d'Applications Web <span>4 000 F</span></a></li>
+          <li><a href="produits.html#prod-landing">Landing Page Premium <span>3 500 F</span></a></li>
+          <li><a href="produits.html#prod-website">Design de Site Web Premium <span>4 500 F</span></a></li>
+          <li><a href="produits.html#prod-ebooks">E-books de Programmation <span>2 500 F</span></a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>INFORMATIONS</h3>
+        <ul class="footer__links footer__links--plain">
+          <li><a href="portefolio.html">Mon portfolio</a></li>
+          <li><a href="#faq">Questions fréquentes</a></li>
+          <li><a href="#comparatif">Comparer les options</a></li>
+          <li><a href="#guides">Ressources gratuites</a></li>
+          <li><button type="button" data-legal="conditions">Conditions de vente</button></li>
+          <li><button type="button" data-legal="confidentialite">Confidentialité</button></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <span>© 2026 KAMIKAGE — Kevin SANGARE. Tous droits réservés.</span>
+      <div>
+        <button type="button" data-legal="mentions">Mentions légales</button>
+        <button type="button" data-legal="confidentialite">Confidentialité</button>
+        <button type="button" data-legal="conditions">Conditions</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== BARRE D'OFFRE COLLANTE ===== -->
+  <div class="offer-bar" id="offerBar" aria-hidden="true">
+    <div class="offer-bar__inner">
+      <div class="offer-bar__info">
+        <strong>Produits dès 1 500 F</strong>
+        <span>62 produits indépendants · paiement unique · pas d'abonnement</span>
+      </div>
+      <div class="offer-bar__price">
+        <span class="from">dès</span>
+        <strong>1 500 F</strong>
+      </div>
+      <a class="btn btn-yellow" href="produits.html#produits" tabindex="-1">Choisir mon produit <span class="btn__dot btn__dot--dark"><svg><use href="#i-arrow"/></svg></span></a>
+    </div>
+  </div>
+
+  <!-- ===== MODALE DE COMMANDE ===== -->
+  <dialog class="modal" id="orderModal" aria-labelledby="orderTitle">
+    <div class="modal__card">
+      <button class="modal__close" type="button" data-modal-close aria-label="Fermer"><svg><use href="#i-close"/></svg></button>
+
+      <aside class="order-summary">
+        <p class="eyebrow eyebrow--light"><i></i> PAIEMENT CHARIOW</p>
+        <div class="order-product">
+          <span class="order-product__mark"><img src="assets/img/logo-eye.webp" alt=""></span>
+          <div><strong id="summaryName">Bundle Développeur Illimité</strong><span id="summaryMeta">Plus de 1 500 fichiers · code, modèles et outils</span></div>
+        </div>
+        <ul class="order-includes" id="summaryIncludes">
+          <li><svg><use href="#i-check"/></svg> Plus de 1 500 fichiers et ressources</li>
+          <li><svg><use href="#i-check"/></svg> Modèles de pages et morceaux de code</li>
+          <li><svg><use href="#i-check"/></svg> Dossiers rangés par thème</li>
+          <li><svg><use href="#i-check"/></svg> Mises à jour du produit incluses</li>
+          <li><svg><use href="#i-check"/></svg> Licence commerciale</li>
+          <li><svg><use href="#i-check"/></svg> Support WhatsApp de Kevin</li>
+        </ul>
+        <div class="order-total">
+          <span>Total à payer</span>
+          <div><strong id="summaryPrice">5 000 FCFA</strong> <span id="summaryOld"></span></div>
+        </div>
+        <p class="order-summary__note">Paiement unique et sécurisé via Chariow (Axa Zara). Fonds crédités directement sur la boutique Chariow KAMIKAGE. Livraison automatique uniquement après paiement confirmé.</p>
+      </aside>
+
+      <div class="order-main">
+        <span class="modal__kicker" id="orderStatusPill">Activation Chariow en cours</span>
+        <h2 id="orderTitle">Paiement sécurisé Chariow</h2>
+        <p class="modal__lead" id="orderLead">Le paiement se fait directement sur le module officiel Chariow, sans quitter la page.</p>
+
+        <div class="field">
+          <label for="orderProduct">Produit à acheter</label>
+          <select id="orderProduct" name="product"></select>
+        </div>
+
+        <div class="chariow-pay-box" id="chariowPayBox">
+          <div class="chariow-pay-box__brand">
+            <strong>chariow</strong>
+            <span>Paiement officiel · Mobile Money &amp; cartes bancaires</span>
+          </div>
+          <button class="btn btn-dark btn-block btn-lg" type="button" id="orderPayBtn">Payer <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></button>
+          <p class="form-note"><svg><use href="#i-lock"/></svg> Sans quitter le site. Aucun lien de ressource n'est donné avant paiement confirmé.</p>
+        </div>
+
+        <div class="chariow-pending" id="orderPendingBox">
+          <p><strong>Ce produit arrive très bientôt sur le paiement automatique Chariow.</strong> Nous connectons chaque fiche à son produit officiel sur Chariow pour que la livraison se fasse automatiquement après paiement.</p>
+          <button class="btn btn-outline btn-block" type="button" id="orderTryTestBtn">Payer via Chariow : ChatGPT de A à Z — 3 000 F</button>
+        </div>
+
+        <ul class="chariow-trust-list">
+          <li><svg><use href="#i-shield"/></svg> Moyens de paiement proposés selon ton pays par Chariow</li>
+          <li><svg><use href="#i-check"/></svg> Reçu de commande et accès retrouvables dans ton espace client Chariow</li>
+          <li><svg><use href="#i-lock"/></svg> Le lien privé des ressources ne s'affiche qu'après paiement validé</li>
+        </ul>
+        <div class="chariow-links-row">
+          <a class="link-btn" id="orderSupportWa" href="https://wa.me/22664951815" target="_blank" rel="noopener">Une question ? Écrire à Kevin sur WhatsApp</a>
+          <a class="link-btn link-btn--muted" href="https://digittools.mychariow.shop" target="_blank" rel="noopener">Boutique Chariow</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===== MODALE LÉGALE ===== -->
+  <dialog class="modal modal--legal" id="legalModal" aria-labelledby="legalTitle">
+    <div class="legal-card">
+      <button class="modal__close" type="button" data-legal-close aria-label="Fermer"><svg><use href="#i-close"/></svg></button>
+      <span class="modal__kicker">KAMIKAGE · Informations</span>
+      <h2 id="legalTitle">Mentions légales</h2>
+      <div class="legal-content" id="legalContent"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div style="padding:24px;text-align:center;background:#ffd21f;color:#0c0c0d;font-weight:700">
+      Active JavaScript pour afficher le catalogue interactif et commander. Tu peux aussi écrire à sangarekevin001@gmail.com ou sur WhatsApp au +226 64 95 18 15.
+    </div>
+  </noscript>
+
+  <script src="assets/js/courses.js"></script>
+  <script src="assets/js/chariow.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/share.js"></script>
+</body>
+</html>

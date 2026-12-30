@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Kevin SANGARE | Développeur Fullstack &amp; Vibe Codeur · KAMIKAGE</title>
+  <meta name="description" content="Portfolio de Kevin SANGARE, 22 ans, développeur fullstack et vibe codeur depuis 4 ans : parcours, compétences, hackathons, CTF et distinctions publiques.">
+  <meta name="theme-color" content="#fbf5ed">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preload" href="assets/fonts/Manrope-400-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/hero-bg.webp" as="image">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===== SVG SPRITE ===== -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.1 3.9A10 10 0 0 0 4.2 16.3L3 21l4.8-1.2A10 10 0 0 0 20.1 3.9ZM12 19.1c-1.5 0-3-.4-4.2-1.2l-.3-.2-2.9.7.8-2.8-.2-.3a8.1 8.1 0 1 1 6.8 3.8Zm4.5-6c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z" fill="currentColor"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 1 0-14 0c0 5 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16H8" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h4l2 2.2h7A2.5 2.5 0 0 1 21 9.7v7.8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5v-10Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.4 2.8 8 7 10 4.2-2 7-5.6 7-10V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 12 2.2 2.2L15.5 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2L12 2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m8.5 13.8-1.2 7 4.7-2.4 4.7 2.4-1.2-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5M11 8.5v5M8.5 11h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <!-- ===== NAV ===== -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="brand-pill" href="index.html" aria-label="KAMIKAGE — retour à l'accueil">
+        <span class="brand-pill__mark"><img src="assets/img/logo-eye.webp" alt="" width="42" height="42"></span>
+        <span class="brand-pill__word">KAMIKAGE<small>produits digitaux</small></span>
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="index.html#catalogue">Catalogue</a>
+        <a href="produits.html#produits">Les produits</a>
+        <a href="portefolio.html" aria-current="page">Mon portfolio</a>
+        <a href="index.html#comparatif">Comparer</a>
+        <a href="index.html#faq">FAQ</a>
+      </div>
+      <div class="nav__actions">
+        <a class="btn btn-dark btn-sm nav__cta" href="produits.html#produits">Voir les 62 produits <span class="btn__dot"><svg><use href="#i-arrow"/></svg></span></a>
+        <button class="nav__burger" type="button" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileMenu"><svg><use href="#i-menu"/></svg></button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__backdrop" data-menu-close></div>
+    <aside class="mobile-menu__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <div class="mobile-menu__top">
+        <span class="brand-pill__word brand-pill__word--light">KAMIKAGE<small>produits digitaux</small></span>
+        <button class="icon-btn icon-btn--light" type="button" data-menu-close aria-label="Fermer le menu"><svg><use href="#i-close"/></svg></button>
+      </div>
+      <nav class="mobile-menu__nav" aria-label="Menu mobile">
+        <a href="index.html#catalogue"><span>01</span>Le catalogue</a>
+        <a href="index.html#en-bref"><span>02</span>Le catalogue en bref</a>
+        <a href="produits.html#produits"><span>03</span>Les 62 produits</a>
+        <a href="portefolio.html"><span>04</span>Mon portfolio</a>
+        <a href="index.html#methode"><span>05</span>Comment ça marche</a>
+        <a href="index.html#comparatif"><span>06</span>Comparer</a>
+        <a href="index.html#faq"><span>07</span>FAQ</a>
+      </nav>
+      <div class="mobile-menu__foot">
+        <a class="btn btn-yellow btn-block" href="produits.html#produits">Choisir mon produit <span class="btn__dot btn__dot--dark"><svg><use href="#i-arrow"/></svg></span></a>
+        <a class="mobile-menu__wa" href="https://wa.me/22664951815?text=Bonjour%20Kevin%2C%20j%27ai%20une%20question%20sur%20les%20produits%20digitaux%20KAMIKAGE." target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg> WhatsApp · +226 64 95 18 15</a>
+      </div>
+    </aside>
+  </div>
+
+  <main>
+    <!-- ===== HERO PORTEFOLIO ===== -->
+    <section class="page-hero pf-hero" id="haut" aria-label="Portfolio de Kevin SANGARE">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__wash" aria-hidden="true"></div>
+      <div class="hero__grain" aria-hidden="true"></div>
+      <div class="container page-hero__inner">
+        <div class="page-hero__copy">
+          <p class="eyebrow reveal">KEVIN SANGARE <i></i> 22 ANS <i></i> DÉVELOPPEUR FULLSTACK</p>
+          <h1 class="reveal">Je construis des produits,<br><span class="hero__mark">pas seulement du code.</span></h1>
+          <p class="page-hero__lead reveal">22 ans, développeur fullstack et vibe codeur depuis 4 ans. Je transforme une idée en application qui tourne, je sécurise ce que je construis, puis je partage mes produits et mes formations sur KAMIKAGE.</p>
+          <div class="page-hero__chips reveal">
+            <a href="#profil">01 · Mon profil</a>
+            <a href="#competences">02 · Compétences</a>
+            <a href="#parcours">03 · Parcours</a>
+            <a href="#distinctions">04 · Distinctions</a>
+            <a href="#kami">05 · La boutique</a>
+          </div>
+          <div class="page-hero__actions reveal">
+            <a class="btn btn-dark btn-lg" href="#parcours">Découvrir mon parcours <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></a>
+            <a class="btn btn-ghost btn-lg" href="produits.html#produits"><span class="btn__play"><svg><use href="#i-arrow"/></svg></span> Voir mes 62 produits</a>
+          </div>
+        </div>
+        <div class="page-hero__art reveal">
+          <div class="founder-card">
+            <div class="founder-card__frame">
+              <img src="assets/img/kevin-portrait.webp" alt="Kevin SANGARE, développeur fullstack et fondateur de KAMIKAGE" width="620" height="620">
+              <span class="founder-card__tag"><svg><use href="#i-check"/></svg> Fullstack · 22 ans</span>
+            </div>
+            <div class="founder-card__caption"><strong>Kevin SANGARE</strong><small>Vibe codeur depuis 4 ans · Burkina Faso</small></div>
+          </div>
+          <img class="page-hero__sticker page-hero__sticker--1" src="assets/img/stickers/laptop.png" alt="" aria-hidden="true">
+          <img class="page-hero__sticker page-hero__sticker--2" src="assets/img/stickers/rocket.png" alt="" aria-hidden="true">
+          <img class="page-hero__sticker page-hero__sticker--3" src="assets/img/stickers/cap.png" alt="" aria-hidden="true">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROFIL ===== -->
+    <section class="section pf-section" id="profil">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--center"><i></i> 01 — QUI SUIS-JE ?</p>
+          <h2>22 ans, deux casquettes,<br><span class="orange">une seule obsession : livrer.</span></h2>
+          <p class="section-sub">Développeur fullstack le jour, créateur de produits digitaux toujours. Voici mon profil en clair, sans jargon compliqué.</p>
+        </header>
+
+        <div class="pf-stats">
+          <div class="pf-stat pf-stat--ink reveal"><strong>22</strong><span>ANS</span><p>Jeune développeur basé au Burkina Faso, curieux de tout ce qui se construit sur le web.</p></div>
+          <div class="pf-stat pf-stat--yellow reveal"><strong>4</strong><span>ANS</span><p>De vibe coding : je conçois et je code avec l'aide d'outils IA, du premier croquis jusqu'au produit fini.</p></div>
+          <div class="pf-stat pf-stat--blue reveal"><strong>62</strong><span>PRODUITS</span><p>Bundles, templates, formations et bonus rangés dans la boutique KAMIKAGE, à acheter à l'unité.</p></div>
+        </div>
+
+        <div class="pf-about">
+          <article class="pf-about__card reveal">
+            <span class="pf-about__icon"><svg><use href="#i-code"/></svg></span>
+            <h3>Développeur fullstack, c'est quoi ?</h3>
+            <p>Un site a deux côtés : la partie que tu vois et touches (les boutons, les couleurs, les pages), et la partie cachée qui range les informations et fait fonctionner les choses. « Fullstack » veut dire que je sais travailler sur <strong>les deux côtés</strong> : je construis l'interface, je branche le serveur, je prépare la base de données et je relie le tout.</p>
+            <p>Résultat : je peux prendre une idée de bout en bout et livrer un produit complet qui fonctionne vraiment, sans dépendre de dix personnes différentes.</p>
+          </article>
+          <article class="pf-about__card pf-about__card--accent reveal">
+            <span class="pf-about__icon"><svg><use href="#i-spark"/></svg></span>
+            <h3>Vibe codeur depuis 4 ans, c'est quoi ?</h3>
+            <p>Le « vibe coding », c'est une façon nouvelle de programmer : je décris ce que je veux construire, j'utilise des assistants intelligents pour écrire et tester vite, puis je relis, je corrige et j'améliore chaque partie avec mon œil de développeur.</p>
+            <p>Ce n'est pas « laisser l'IA faire tout le travail » : c'est savoir poser la bonne question, repérer les erreurs et transformer un prototype en quelque chose de propre, sûr et utilisable. J'ai commencé à 18 ans, et ça fait 4 ans que je pratique.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COMPÉTENCES ===== -->
+    <section class="section pf-section pf-section--tint" id="competences">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--center"><i></i> 02 — CE QUE JE SAIS FAIRE</p>
+          <h2>Des briques solides,<br><span class="orange">pour bâtir vite et bien.</span></h2>
+          <p class="section-sub">Chaque compétence sert le même objectif : sortir un produit clair, rapide et facile à faire évoluer.</p>
+        </header>
+
+        <div class="pf-skills">
+          <article class="pf-skill reveal" style="--pf-bg:#dcecf7;--pf-accent:#2f6fa8">
+            <span class="pf-skill__num">01</span>
+            <h3>Front-end &amp; interfaces</h3>
+            <p>Des pages et applications faciles à utiliser, lisibles sur téléphone comme sur ordinateur, avec des animations qui rendent l'expérience vivante sans nuire à la clarté.</p>
+            <ul><li>Interfaces responsive</li><li>Design systems &amp; composants</li><li>Micro-interactions UI/UX</li></ul>
+          </article>
+          <article class="pf-skill reveal" style="--pf-bg:#f9e4d3;--pf-accent:#e6502c">
+            <span class="pf-skill__num">02</span>
+            <h3>Back-end &amp; API</h3>
+            <p>La partie cachée qui fait tourner une application : serveurs, comptes utilisateurs, paiements, envoi d'e-mails et échanges de données avec d'autres services.</p>
+            <ul><li>Serveurs &amp; logique métier</li><li>API REST &amp; intégrations</li><li>Authentification &amp; rôles</li></ul>
+          </article>
+          <article class="pf-skill reveal" style="--pf-bg:#ffd21f;--pf-accent:#0c0c0d">
+            <span class="pf-skill__num">03</span>
+            <h3>Bases de données</h3>
+            <p>Ranger les bonnes informations au bon endroit pour qu'elles restent faciles à retrouver, à protéger et à faire grandir quand le projet réussit.</p>
+            <ul><li>Modélisation de données</li><li>Requêtes &amp; optimisation</li><li>Sauvegardes propres</li></ul>
+          </article>
+          <article class="pf-skill reveal" style="--pf-bg:#dcecf7;--pf-accent:#0c0c0d">
+            <span class="pf-skill__num">04</span>
+            <h3>IA &amp; automatisation</h3>
+            <p>Intégrer des assistants et des workflows intelligents dans de vrais produits : génération de contenu, traitement de documents, bots et gains de temps concrets.</p>
+            <ul><li>Prompts &amp; agents IA</li><li>Workflows automatisés</li><li>Prototypes IA rapides</li></ul>
+          </article>
+          <article class="pf-skill reveal" style="--pf-bg:#f9e4d3;--pf-accent:#0c0c0d">
+            <span class="pf-skill__num">05</span>
+            <h3>Cybersécurité &amp; CTF</h3>
+            <p>Penser à la protection dès le départ, et s'entraîner sur des défis réels de sécurité web, API et serveur pour mieux défendre ce que je construis.</p>
+            <ul><li>Bonnes pratiques défensives</li><li>Défis CTF web / API</li><li>Audit de bases simples</li></ul>
+          </article>
+          <article class="pf-skill reveal" style="--pf-bg:#ffd21f;--pf-accent:#e6502c">
+            <span class="pf-skill__num">06</span>
+            <h3>Prototypage &amp; livraison</h3>
+            <p>Passer rapidement de l'idée à une version testable, écouter les retours, corriger, puis emballer le produit avec une documentation claire en français.</p>
+            <ul><li>MVP &amp; itérations rapides</li><li>Documentation expliquée</li><li>Mise en ligne &amp; support</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PARCOURS ===== -->
+    <section class="section pf-section" id="parcours">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--center"><i></i> 03 — MON PARCOURS</p>
+          <h2>Les étapes qui m'ont fait,<br><span class="orange">de A à Z et au-delà.</span></h2>
+          <p class="section-sub">Des premiers prototypes aux hackathons et défis de sécurité : chaque étape m'a appris à construire plus proprement et à défendre mieux ce que je livre.</p>
+        </header>
+
+        <ol class="pf-timeline">
+          <li class="pf-step reveal">
+            <span class="pf-step__dot">01</span>
+            <div class="pf-step__body">
+              <p class="pf-step__date">2022 → AUJOURD'HUI · 4 ANS</p>
+              <h3>Le début du vibe coding</h3>
+              <p>À 18 ans, je construis mes premiers projets en combinant mes bases de développeur et des assistants IA. Quatre ans plus tard, cette méthode est devenue ma façon de travailler : aller vite sans sacrifier la qualité, tester souvent et toujours comprendre le code que je livre.</p>
+              <span class="pf-step__tag">Développement fullstack · IA appliquée</span>
+            </div>
+          </li>
+          <li class="pf-step reveal">
+            <span class="pf-step__dot">02</span>
+            <div class="pf-step__body">
+              <p class="pf-step__date">DÉCEMBRE 2025 · U-AUBEN BOBO</p>
+              <h3>1<sup>re</sup> place au Grand Hackathon IA &amp; Entrepreneuriat Étudiant</h3>
+              <p>Avec l'équipe <strong>ARGUS CORP-AI</strong>, nous avons conçu et développé le projet le plus innovant et viable en intelligence artificielle du hackathon. Certificat de mérite · 1<sup>re</sup> place, dotée de 75 000 F.</p>
+              <span class="pf-step__tag">IA · Entrepreneuriat · Travail en équipe</span>
+            </div>
+          </li>
+          <li class="pf-step reveal">
+            <span class="pf-step__dot">03</span>
+            <div class="pf-step__body">
+              <p class="pf-step__date">20 AVRIL → 2 JUILLET 2026</p>
+              <h3>AI Challenge — Leading Change Africa × Intro Group</h3>
+              <p>Participation au défi d'intelligence artificielle organisé par Leading Change Africa en partenariat avec Intro Group. Certificat de participation décerné le 2 juillet 2026.</p>
+              <span class="pf-step__tag">AI Challenge · Certificat de participation</span>
+            </div>
+          </li>
+          <li class="pf-step reveal">
+            <span class="pf-step__dot">04</span>
+            <div class="pf-step__body">
+              <p class="pf-step__date">2026</p>
+              <h3>Alumni du programme Leading Change Africa</h3>
+              <p>J'ai terminé un programme de Leading Change Africa et je fais partie de la communauté des Alumni LCA, un réseau de jeunes qui continuent à apprendre, construire et se soutenir.</p>
+              <span class="pf-step__tag">Leadership · Communauté Alumni LCA</span>
+            </div>
+          </li>
+          <li class="pf-step reveal">
+            <span class="pf-step__dot">05</span>
+            <div class="pf-step__body">
+              <p class="pf-step__date">26 DÉCEMBRE 2026 · EN LIGNE</p>
+              <h3>Hack The Holidays CTF 2026 — Peshawar Pentesters</h3>
+              <p>Participation au CTF « Hack The Holidays » avec des défis de sécurité web, API et serveur. Une expérience concrète pour renforcer ma manière de concevoir des applications défensives.</p>
+              <span class="pf-step__tag">Cybersécurité · Web · API · Server-side</span>
+            </div>
+          </li>
+        </ol>
+
+        <div class="pf-extra reveal">
+          <p class="pf-extra__label">Aussi dans mon parcours</p>
+          <div class="pf-extra__chips">
+            <span><svg><use href="#i-check"/></svg> Participation au hackathon ESI</span>
+            <span><svg><use href="#i-check"/></svg> Certificat de langue anglaise — American Language Center</span>
+            <span><svg><use href="#i-check"/></svg> Formations continues en développement &amp; IA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DISTINCTIONS PUBLIQUES ===== -->
+    <section class="section pf-section pf-section--tint" id="distinctions">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--center"><i></i> 04 — DISTINCTIONS PUBLIQUES</p>
+          <h2>Les preuves que je peux montrer,<br><span class="orange">sans exposer ma vie privée.</span></h2>
+          <p class="section-sub">Clique sur un certificat pour le voir en grand. Je publie uniquement mes distinctions publiques : mes pièces d'identité et documents personnels ne figurent pas sur ce site.</p>
+        </header>
+
+        <div class="pf-gallery">
+          <figure class="pf-cert reveal">
+            <button class="pf-cert__view js-cert" type="button" data-cert="assets/img/portfolio/ctf-2026.webp" data-title="Hack The Holidays CTF 2026 — Peshawar Pentesters" aria-label="Agrandir le certificat Hack The Holidays CTF 2026">
+              <img src="assets/img/portfolio/ctf-2026.webp" alt="Certificat de participation Kevin SANGARE — Hack The Holidays CTF 2026, Peshawar Pentesters, 26 décembre 2026" width="1400" height="990" loading="lazy">
+              <span class="pf-cert__zoom"><svg><use href="#i-zoom"/></svg> Voir en grand</span>
+            </button>
+            <figcaption>
+              <span class="pf-cert__tag">CYBERSÉCURITÉ · 26 DÉC. 2026</span>
+              <h3>Hack The Holidays CTF 2026</h3>
+              <p>Certificat de participation décerné par Peshawar Pentesters pour des défis de sécurité web, API et serveur. Code de vérification : HTH26-M2Q8-KEUK.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="pf-cert reveal">
+            <button class="pf-cert__view js-cert" type="button" data-cert="assets/img/portfolio/leading-change.webp" data-title="AI Challenge — Leading Change Africa × Intro Group" aria-label="Agrandir le certificat AI Challenge Leading Change Africa">
+              <img src="assets/img/portfolio/leading-change.webp" alt="Certificat de participation SANGARE KEVIN — AI Challenge organisé par Leading Change Africa en partenariat avec Intro Group, 2 juillet 2026" width="1216" height="848" loading="lazy">
+              <span class="pf-cert__zoom"><svg><use href="#i-zoom"/></svg> Voir en grand</span>
+            </button>
+            <figcaption>
+              <span class="pf-cert__tag">IA · 2 JUILLET 2026</span>
+              <h3>AI Challenge — Leading Change Africa × Intro Group</h3>
+              <p>Certificat de participation au défi IA du 20 avril au 2 juillet 2026, organisé par Leading Change Africa en partenariat avec Intro Group.</p>
+            </figcaption>
+          </figure>
+
+          <div class="pf-badge-card reveal">
+            <span class="pf-badge-card__icon"><svg><use href="#i-award"/></svg></span>
+            <div class="pf-badge-card__body">
+              <span class="pf-cert__tag">LEADERSHIP · 2026</span>
+              <h3>Alumni — Leading Change Africa</h3>
+              <p>Membre de la communauté des Alumni LCA après la réussite du programme. Ce statut est présenté ici sous forme de texte : aucun e-mail ni document privé n'est publié.</p>
+            </div>
+            <div class="pf-badge-card__pill"><svg><use href="#i-shield"/></svg> Confidentialité respectée</div>
+          </div>
+        </div>
+
+        <p class="pf-privacy reveal"><svg><use href="#i-lock"/></svg> Mes documents d'identité, attestations scolaires et pièces administratives ne sont ni publiés ni téléchargeables sur ce site. Seules mes réalisations et distinctions publiques sont partagées.</p>
+      </div>
+    </section>
+
+    <!-- ===== LA BOUTIQUE ===== -->
+    <section class="section pf-section" id="kami">
+      <div class="container">
+        <div class="pf-shop reveal">
+          <div class="pf-shop__copy">
+            <p class="eyebrow eyebrow--light"><i></i> DU PORTFOLIO À LA BOUTIQUE</p>
+            <h2>Ce que je construis,<br><span>je le partage.</span></h2>
+            <p>Tout ce que j'apprends en codant, en testant et en résolvant des défis se transforme en ressources utiles : bundles de développement, templates de sites, 53 formations et 4 bonus. Chaque produit est vendu seul, en paiement unique, avec une explication simple et une illustration.</p>
+            <div class="pf-shop__actions">
+              <a class="btn btn-yellow btn-lg" href="produits.html#produits">Explorer les 62 produits <span class="btn__dot btn__dot--dark"><svg><use href="#i-arrow"/></svg></span></a>
+              <a class="btn btn-outline-light btn-lg" href="index.html">Retour à l'accueil <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></a>
+            </div>
+          </div>
+          <div class="pf-shop__art" aria-hidden="true">
+            <span class="pf-shop__big">62</span>
+            <span class="pf-shop__label">PRODUITS<br>INDÉPENDANTS</span>
+            <img src="assets/img/stickers/rocket.png" alt="">
+          </div>
+        </div>
+
+        <div class="pf-contact reveal">
+          <div>
+            <p class="eyebrow"><i></i> TRAVAILLONS ENSEMBLE</p>
+            <h2>Un projet, une question,<br><span class="orange">une idée à construire ?</span></h2>
+            <p>Écris-moi directement sur WhatsApp ou par e-mail : je réponds moi-même, en français, et je te dis honnêtement ce que je peux faire pour t'aider.</p>
+          </div>
+          <div class="pf-contact__links">
+            <a class="btn btn-dark btn-lg" href="https://wa.me/22664951815?text=Bonjour%20Kevin%2C%20j%27ai%20vu%20ton%20portfolio%20et%20je%20voudrais%20discuter%20d%27un%20projet." target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg> WhatsApp · +226 64 95 18 15 <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></a>
+            <a class="btn btn-outline btn-lg" href="mailto:sangarekevin001@gmail.com"><svg><use href="#i-mail"/></svg> sangarekevin001@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="footer__logo" href="index.html" aria-label="KAMIKAGE — accueil">
+          <span class="footer__logo-mark"><img src="assets/img/logo-eye.webp" alt="" width="48" height="48"></span>
+          <span>KAMIKAGE<small>produits digitaux</small></span>
+        </a>
+        <p>KAMIKAGE conçoit des produits digitaux prêts à l'emploi pour les développeurs, les créateurs de sites et les entrepreneurs en Afrique. Des fichiers propres, expliqués simplement, à adapter et à livrer.</p>
+        <span class="footer__badge"><i></i> Conçu au Burkina Faso · Pensé pour l'Afrique</span>
+      </div>
+      <div class="footer__col">
+        <h3>ME CONTACTER</h3>
+        <ul class="footer__contact">
+          <li><span><svg><use href="#i-whatsapp"/></svg></span><div><small>WhatsApp</small><a href="https://wa.me/22664951815?text=Bonjour%20Kevin%2C%20je%20viens%20du%20site%20KAMIKAGE." target="_blank" rel="noopener">+226 64 95 18 15</a></div></li>
+          <li><span><svg><use href="#i-mail"/></svg></span><div><small>E-mail</small><a href="mailto:sangarekevin001@gmail.com">sangarekevin001@gmail.com</a></div></li>
+          <li><span><svg><use href="#i-pin"/></svg></span><div><small>Fondateur</small><strong>Kevin SANGARE</strong></div></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>LES PRODUITS</h3>
+        <ul class="footer__links">
+          <li><a href="produits.html#prod-developer">Bundle Développeur Illimité <span>5 000 F</span></a></li>
+          <li><a href="produits.html#prod-webapp">Bundle d'Applications Web <span>4 000 F</span></a></li>
+          <li><a href="produits.html#prod-landing">Landing Page Premium <span>3 500 F</span></a></li>
+          <li><a href="produits.html#prod-website">Design de Site Web Premium <span>4 500 F</span></a></li>
+          <li><a href="produits.html#prod-ebooks">E-books de Programmation <span>2 500 F</span></a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>INFORMATIONS</h3>
+        <ul class="footer__links footer__links--plain">
+          <li><a href="portefolio.html">Mon portfolio</a></li>
+          <li><a href="index.html#faq">Questions fréquentes</a></li>
+          <li><a href="index.html#comparatif">Comparer les options</a></li>
+          <li><a href="index.html#guides">Ressources gratuites</a></li>
+          <li><button type="button" data-legal="conditions">Conditions de vente</button></li>
+          <li><button type="button" data-legal="confidentialite">Confidentialité</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 KAMIKAGE — Kevin SANGARE. Tous droits réservés.</span>
+      <div>
+        <button type="button" data-legal="mentions">Mentions légales</button>
+        <button type="button" data-legal="confidentialite">Confidentialité</button>
+        <button type="button" data-legal="conditions">Conditions</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== BARRE D'OFFRE COLLANTE ===== -->
+  <div class="offer-bar" id="offerBar" aria-hidden="true">
+    <div class="offer-bar__inner">
+      <div class="offer-bar__info">
+        <strong>Produits dès 1 500 F</strong>
+        <span>62 produits indépendants · paiement unique · pas d'abonnement</span>
+      </div>
+      <div class="offer-bar__price"><span class="from">dès</span><strong>1 500 F</strong></div>
+      <a class="btn btn-yellow" href="produits.html#produits" tabindex="-1">Voir les produits <span class="btn__dot btn__dot--dark"><svg><use href="#i-arrow"/></svg></span></a>
+    </div>
+  </div>
+
+  <!-- ===== MODALE DE COMMANDE ===== -->
+  <dialog class="modal" id="orderModal" aria-labelledby="orderTitle">
+    <div class="modal__card">
+      <button class="modal__close" type="button" data-modal-close aria-label="Fermer"><svg><use href="#i-close"/></svg></button>
+
+      <aside class="order-summary">
+        <p class="eyebrow eyebrow--light"><i></i> PAIEMENT CHARIOW</p>
+        <div class="order-product">
+          <span class="order-product__mark"><img src="assets/img/logo-eye.webp" alt=""></span>
+          <div><strong id="summaryName">Bundle Développeur Illimité</strong><span id="summaryMeta">Plus de 1 500 fichiers · code, modèles et outils</span></div>
+        </div>
+        <ul class="order-includes" id="summaryIncludes">
+          <li><svg><use href="#i-check"/></svg> Plus de 1 500 fichiers et ressources</li>
+          <li><svg><use href="#i-check"/></svg> Modèles de pages et morceaux de code</li>
+          <li><svg><use href="#i-check"/></svg> Dossiers rangés par thème</li>
+          <li><svg><use href="#i-check"/></svg> Mises à jour du produit incluses</li>
+          <li><svg><use href="#i-check"/></svg> Licence commerciale</li>
+          <li><svg><use href="#i-check"/></svg> Support WhatsApp de Kevin</li>
+        </ul>
+        <div class="order-total">
+          <span>Total à payer</span>
+          <div><strong id="summaryPrice">5 000 FCFA</strong> <span id="summaryOld"></span></div>
+        </div>
+        <p class="order-summary__note">Paiement unique et sécurisé via Chariow (Axa Zara). Fonds crédités directement sur la boutique Chariow KAMIKAGE. Livraison automatique uniquement après paiement confirmé.</p>
+      </aside>
+
+      <div class="order-main">
+        <span class="modal__kicker" id="orderStatusPill">Activation Chariow en cours</span>
+        <h2 id="orderTitle">Paiement sécurisé Chariow</h2>
+        <p class="modal__lead" id="orderLead">Le paiement se fait directement sur le module officiel Chariow, sans quitter la page.</p>
+
+        <div class="field">
+          <label for="orderProduct">Produit à acheter</label>
+          <select id="orderProduct" name="product"></select>
+        </div>
+
+        <div class="chariow-pay-box" id="chariowPayBox">
+          <div class="chariow-pay-box__brand">
+            <strong>chariow</strong>
+            <span>Paiement officiel · Mobile Money &amp; cartes bancaires</span>
+          </div>
+          <button class="btn btn-dark btn-block btn-lg" type="button" id="orderPayBtn">Payer <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></button>
+          <p class="form-note"><svg><use href="#i-lock"/></svg> Sans quitter le site. Aucun lien de ressource n'est donné avant paiement confirmé.</p>
+        </div>
+
+        <div class="chariow-pending" id="orderPendingBox">
+          <p><strong>Ce produit arrive très bientôt sur le paiement automatique Chariow.</strong> Nous connectons chaque fiche à son produit officiel sur Chariow pour que la livraison se fasse automatiquement après paiement.</p>
+          <button class="btn btn-outline btn-block" type="button" id="orderTryTestBtn">Payer via Chariow : ChatGPT de A à Z — 3 000 F</button>
+        </div>
+
+        <ul class="chariow-trust-list">
+          <li><svg><use href="#i-shield"/></svg> Moyens de paiement proposés selon ton pays par Chariow</li>
+          <li><svg><use href="#i-check"/></svg> Reçu de commande et accès retrouvables dans ton espace client Chariow</li>
+          <li><svg><use href="#i-lock"/></svg> Le lien privé des ressources ne s'affiche qu'après paiement validé</li>
+        </ul>
+        <div class="chariow-links-row">
+          <a class="link-btn" id="orderSupportWa" href="https://wa.me/22664951815" target="_blank" rel="noopener">Une question ? Écrire à Kevin sur WhatsApp</a>
+          <a class="link-btn link-btn--muted" href="https://digittools.mychariow.shop" target="_blank" rel="noopener">Boutique Chariow</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===== MODALE LÉGALE ===== -->
+  <dialog class="modal modal--legal" id="legalModal" aria-labelledby="legalTitle">
+    <div class="legal-card">
+      <button class="modal__close" type="button" data-legal-close aria-label="Fermer"><svg><use href="#i-close"/></svg></button>
+      <span class="modal__kicker">KAMIKAGE · Informations</span>
+      <h2 id="legalTitle">Mentions légales</h2>
+      <div class="legal-content" id="legalContent"></div>
+    </div>
+  </dialog>
+
+  <!-- ===== MODALE CERTIFICAT ===== -->
+  <dialog class="modal modal--cert" id="certModal" aria-labelledby="certTitle">
+    <div class="cert-card">
+      <button class="modal__close" type="button" data-cert-close aria-label="Fermer"><svg><use href="#i-close"/></svg></button>
+      <h2 id="certTitle">Certificat</h2>
+      <img id="certImage" alt="">
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div style="padding:24px;text-align:center;background:#ffd21f;color:#0c0c0d;font-weight:700">
+      Active JavaScript pour commander. Tu peux aussi écrire à sangarekevin001@gmail.com ou sur WhatsApp au +226 64 95 18 15.
+    </div>
+  </noscript>
+
+  <script src="assets/js/courses.js"></script>
+  <script src="assets/js/chariow.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/share.js"></script>
+</body>
+</html>

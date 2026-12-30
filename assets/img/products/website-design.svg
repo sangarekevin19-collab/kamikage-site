@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Illustration : une table de studio avec des modèles de sites, une palette de couleurs et des tutoriels">
+  <rect width="800" height="560" rx="28" fill="#f9e4d3"/>
+  <circle cx="690" cy="110" r="74" fill="#ffd21f" stroke="#0c0c0d" stroke-width="3"/>
+  <circle cx="105" cy="460" r="58" fill="#dcecf7" stroke="#0c0c0d" stroke-width="3"/>
+  <ellipse cx="400" cy="508" rx="290" ry="18" fill="#0c0c0d" opacity=".1"/>
+
+  <!-- Grande carte de design principale -->
+  <g transform="rotate(-4 340 265)">
+    <rect x="118" y="78" width="420" height="340" rx="20" fill="#0c0c0d"/>
+    <rect x="130" y="90" width="396" height="316" rx="12" fill="#fff"/>
+    <rect x="130" y="90" width="396" height="36" rx="12" fill="#dcecf7"/>
+    <path d="M130 122h396" stroke="#0c0c0d" stroke-width="3"/>
+    <circle cx="150" cy="108" r="4.5" fill="#e6502c"/><circle cx="166" cy="108" r="4.5" fill="#ffd21f"/><circle cx="182" cy="108" r="4.5" fill="#8fd0a8"/>
+    <rect x="154" y="146" width="220" height="22" rx="6" fill="#0c0c0d"/>
+    <rect x="154" y="178" width="160" height="9" rx="4" fill="#0c0c0d" opacity=".35"/>
+    <rect x="154" y="196" width="190" height="9" rx="4" fill="#0c0c0d" opacity=".25"/>
+    <rect x="154" y="224" width="104" height="30" rx="15" fill="#e6502c"/>
+    <rect x="392" y="146" width="112" height="108" rx="12" fill="#ffd21f" stroke="#0c0c0d" stroke-width="3"/>
+    <path d="M420 222l24-30 18 20 12-14 20 24Z" fill="#e6502c" stroke="#0c0c0d" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="430" cy="172" r="9" fill="#0c0c0d"/>
+    <rect x="154" y="278" width="106" height="104" rx="10" fill="#f9e4d3" stroke="#0c0c0d" stroke-width="2.5"/>
+    <rect x="272" y="278" width="106" height="104" rx="10" fill="#dcecf7" stroke="#0c0c0d" stroke-width="2.5"/>
+    <rect x="390" y="278" width="114" height="104" rx="10" fill="#f9e4d3" stroke="#0c0c0d" stroke-width="2.5"/>
+    <rect x="166" y="292" width="82" height="34" rx="6" fill="#e6502c" opacity=".8"/>
+    <rect x="166" y="336" width="66" height="7" rx="3" fill="#0c0c0d" opacity=".4"/>
+    <rect x="284" y="292" width="82" height="34" rx="6" fill="#0c0c0d" opacity=".8"/>
+    <rect x="284" y="336" width="66" height="7" rx="3" fill="#0c0c0d" opacity=".4"/>
+    <rect x="402" y="292" width="90" height="34" rx="6" fill="#ffd21f"/>
+    <rect x="402" y="336" width="66" height="7" rx="3" fill="#0c0c0d" opacity=".4"/>
+  </g>
+
+  <!-- Palette de couleurs -->
+  <g transform="rotate(8 620 330)">
+    <rect x="540" y="222" width="176" height="210" rx="18" fill="#fff" stroke="#0c0c0d" stroke-width="4"/>
+    <text x="628" y="256" text-anchor="middle" fill="#0c0c0d" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="13" letter-spacing="1">PALETTE</text>
+    <circle cx="580" cy="296" r="18" fill="#0c0c0d"/><circle cx="628" cy="296" r="18" fill="#e6502c"/><circle cx="676" cy="296" r="18" fill="#ffd21f"/>
+    <circle cx="580" cy="344" r="18" fill="#dcecf7"/><circle cx="628" cy="344" r="18" fill="#f9e4d3"/><circle cx="676" cy="344" r="18" fill="#2f9e6b"/>
+    <rect x="562" y="382" width="132" height="26" rx="13" fill="#0c0c0d"/>
+    <text x="628" y="400" text-anchor="middle" fill="#ffd21f" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="11">STYLE KIT</text>
+  </g>
+
+  <!-- Crayon -->
+  <g transform="rotate(32 112 250)">
+    <rect x="92" y="150" width="30" height="170" rx="8" fill="#e6502c" stroke="#0c0c0d" stroke-width="3.5"/>
+    <path d="M92 320h30l-15 30Z" fill="#f9e4d3" stroke="#0c0c0d" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="m107 341 4 9-8 0Z" fill="#0c0c0d"/>
+    <rect x="92" y="150" width="30" height="28" rx="8" fill="#ffd21f" stroke="#0c0c0d" stroke-width="3.5"/>
+  </g>
+
+  <!-- Badge tutoriels -->
+  <g transform="rotate(-8 610 470)">
+    <rect x="510" y="440" width="210" height="54" rx="18" fill="#0c0c0d"/>
+    <circle cx="542" cy="467" r="14" fill="#ffd21f"/>
+    <path d="m538 460 12 7-12 7Z" fill="#0c0c0d"/>
+    <text x="628" y="473" text-anchor="middle" fill="#fff" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="12">TUTORIELS INCLUS</text>
+  </g>
+  <path d="M682 202c2 15 6 19 21 21-15 2-19 6-21 21-2-15-6-19-21-21 15-2 19-6 21-21Z" fill="#e6502c" stroke="#0c0c0d" stroke-width="2.5"/>
+</svg>

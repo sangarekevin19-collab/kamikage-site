@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Les produits — KAMIKAGE | 62 produits et formations expliqués simplement</title>
+  <meta name="description" content="Découvre les 62 produits digitaux KAMIKAGE : 5 bundles et templates, 53 formations en ligne et 4 bonus. Descriptions simples, illustrations, paiement unique, sans abonnement.">
+  <meta name="theme-color" content="#fbf5ed">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preload" href="assets/fonts/Manrope-400-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===== SVG SPRITE ===== -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.1 3.9A10 10 0 0 0 4.2 16.3L3 21l4.8-1.2A10 10 0 0 0 20.1 3.9ZM12 19.1c-1.5 0-3-.4-4.2-1.2l-.3-.2-2.9.7.8-2.8-.2-.3a8.1 8.1 0 1 1 6.8 3.8Zm4.5-6c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z" fill="currentColor"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 1 0-14 0c0 5 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16H8" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h4l2 2.2h7A2.5 2.5 0 0 1 21 9.7v7.8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5v-10Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.4 2.8 8 7 10 4.2-2 7-5.6 7-10V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 12 2.2 2.2L15.5 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <!-- ===== NAV ===== -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="brand-pill" href="index.html" aria-label="KAMIKAGE — retour à l'accueil">
+        <span class="brand-pill__mark"><img src="assets/img/logo-eye.webp" alt="" width="42" height="42"></span>
+        <span class="brand-pill__word">KAMIKAGE<small>produits digitaux</small></span>
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="index.html#catalogue">Catalogue</a>
+        <a href="produits.html#produits" aria-current="page">Les produits</a>
+        <a href="portefolio.html">Mon portfolio</a>
+        <a href="index.html#comparatif">Comparer</a>
+        <a href="index.html#faq">FAQ</a>
+      </div>
+      <div class="nav__actions">
+        <a class="btn btn-dark btn-sm nav__cta" href="#produits">Voir les 62 produits <span class="btn__dot"><svg><use href="#i-arrow"/></svg></span></a>
+        <button class="nav__burger" type="button" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileMenu"><svg><use href="#i-menu"/></svg></button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__backdrop" data-menu-close></div>
+    <aside class="mobile-menu__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <div class="mobile-menu__top">
+        <span class="brand-pill__word brand-pill__word--light">KAMIKAGE<small>produits digitaux</small></span>
+        <button class="icon-btn icon-btn--light" type="button" data-menu-close aria-label="Fermer le menu"><svg><use href="#i-close"/></svg></button>
+      </div>
+      <nav class="mobile-menu__nav" aria-label="Menu mobile">
+        <a href="index.html#catalogue"><span>01</span>Le catalogue</a>
+        <a href="index.html#en-bref"><span>02</span>Le catalogue en bref</a>
+        <a href="produits.html#produits"><span>03</span>Les 62 produits</a>
+        <a href="index.html#methode"><span>04</span>Comment ça marche</a>
+        <a href="index.html#comparatif"><span>05</span>Comparer</a>
+        <a href="index.html#faq"><span>06</span>FAQ</a>
+        <a href="index.html#guides"><span>07</span>Ressources gratuites</a>
+        <a href="portefolio.html"><span>08</span>Mon portfolio</a>
+      </nav>
+      <div class="mobile-menu__foot">
+        <a class="btn btn-yellow btn-block" href="#produits">Choisir mon produit <span class="btn__dot btn__dot--dark"><svg><use href="#i-arrow"/></svg></span></a>
+        <a class="mobile-menu__wa" href="https://wa.me/22664951815?text=Bonjour%20Kevin%2C%20j%27ai%20une%20question%20sur%20les%20produits%20digitaux%20KAMIKAGE." target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg> WhatsApp · +226 64 95 18 15</a>
+      </div>
+    </aside>
+  </div>
+
+  <main>
+    <!-- ===== EN-TÊTE DE LA PAGE SECONDAIRE ===== -->
+    <section class="page-hero" id="haut" aria-label="Les produits KAMIKAGE">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__wash" aria-hidden="true"></div>
+      <div class="hero__grain" aria-hidden="true"></div>
+      <div class="container page-hero__inner">
+        <div class="page-hero__copy">
+          <p class="eyebrow reveal">KAMIKAGE <i></i> LA PAGE PRODUITS <i></i> 62 PRODUITS</p>
+          <h1 class="reveal">62 produits,<br><span class="hero__mark">expliqués simplement.</span></h1>
+          <p class="page-hero__lead reveal">Et aussi 53 formations et 4 bonus, chacun avec sa fiche illustrée. Tu vois une image, tu lis une explication claire, et tu sais exactement ce que tu reçois. Chaque produit s'achète seul, une seule fois.</p>
+          <div class="page-hero__chips reveal">
+            <a href="#prod-developer">01 · Développeur</a>
+            <a href="#prod-webapp">02 · Applications Web</a>
+            <a href="#prod-landing">03 · Landing Pages</a>
+            <a href="#prod-website">04 · Design de Site</a>
+            <a href="#prod-ebooks">05 · E-books Code</a>
+            <a href="#formations">+ 57 formations &amp; bonus</a>
+          </div>
+          <div class="page-hero__actions reveal">
+            <a class="btn btn-dark btn-lg" href="#produits">Voir les 62 fiches <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></a>
+            <a class="btn btn-ghost btn-lg" href="index.html"><span class="btn__play"><svg><use href="#i-arrow"/></svg></span> Retour à l'accueil</a>
+          </div>
+        </div>
+        <div class="page-hero__art reveal">
+          <div class="founder-card">
+            <div class="founder-card__frame">
+              <img src="assets/img/kevin/kevin-teal-rooftop.webp" alt="Kevin SANGARE, fondateur de KAMIKAGE" width="620" height="620">
+              <span class="founder-card__tag"><svg><use href="#i-check"/></svg> Fondateur · KAMIKAGE</span>
+            </div>
+            <div class="founder-card__caption"><strong>Kevin SANGARE</strong><small>Créateur des produits digitaux</small></div>
+          </div>
+          <img class="page-hero__sticker page-hero__sticker--1" src="assets/img/stickers/folder.png" alt="" aria-hidden="true">
+          <img class="page-hero__sticker page-hero__sticker--2" src="assets/img/stickers/rocket.png" alt="" aria-hidden="true">
+          <img class="page-hero__sticker page-hero__sticker--3" src="assets/img/stickers/cloud.png" alt="" aria-hidden="true">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION PRODUIT : 5 TEMPLATES PERSONNALISÉS ===== -->
+    <section class="section produit-page" id="produits">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--center"><i></i> LA SECTION PRODUIT</p>
+          <h2>62 fiches produit.<br><span class="orange">Chacune avec son modèle et son image.</span></h2>
+          <p class="section-sub">Cinq bundles et templates en haut, puis 53 formations et 4 bonus juste après. Chaque fiche a sa propre illustration et une explication qu'un enfant de 10 ans peut lire. Le bouton « Acheter » est toujours tout en bas, juste sous la description.</p>
+        </header>
+
+        <!-- 01 · BUNDLE DÉVELOPPEUR ILLIMITÉ — TEMPLATE « ATELIER / BOÎTE À OUTILS » -->
+        <article class="product-sheet sheet--developer reveal" id="prod-developer">
+          <div class="sheet__ribbon">
+            <span>01 · LE PLUS GROS CATALOGUE</span>
+            <b>1500+ RESSOURCES</b>
+          </div>
+          <div class="sheet__dev-grid">
+            <div class="sheet__dev-intro">
+              <p class="sheet__kicker">BUNDLE DÉVELOPPEUR ILLIMITÉ</p>
+              <h3>Une boîte à outils géante pour créer sans repartir de zéro.</h3>
+              <p class="sheet__original">Nom d'origine : Unlimited Developer Bundle</p>
+              <div class="sheet__price-badge"><span>PAIEMENT UNIQUE</span><strong>5 000 FCFA</strong></div>
+            </div>
+            <div class="sheet__dev-art">
+              <img src="assets/img/products/developer-bundle.svg" alt="Une grande boîte à outils KAMIKAGE pleine de dossiers, de fichiers de code et de modèles, avec le badge 1500+ ressources" width="800" height="560" loading="lazy">
+            </div>
+          </div>
+          <div class="sheet__dev-drawers">
+            <div class="drawer"><span>01</span><b>Des morceaux de code</b><small>À copier dans ton projet</small></div>
+            <div class="drawer"><span>02</span><b>Des modèles de pages</b><small>Déjà dessinés, prêts à changer</small></div>
+            <div class="drawer"><span>03</span><b>Des petits programmes</b><small>Pour gagner du temps</small></div>
+          </div>
+          <div class="sheet__desc">
+            <p class="sheet__desc-label">En clair, c'est quoi ?</p>
+            <p>Imagine une immense boîte à outils pour fabriquer des sites et des applications. Dedans, il y a plus de 1 500 fichiers déjà préparés : des morceaux de code, des modèles de pages et des petits programmes.</p>
+            <p>Quand tu veux créer un projet, tu n'as pas besoin de tout écrire à la main. Tu prends les pièces dont tu as besoin, tu changes les textes et les couleurs, et ton projet prend forme beaucoup plus vite. C'est un peu comme construire avec des briques de LEGO déjà rangées par couleur.</p>
+            <button class="btn btn-dark btn-lg js-order" type="button" data-product="developer-bundle">Acheter <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></button>
+          </div>
+        </article>
+
+        <!-- 02 · BUNDLE D'APPLICATIONS WEB — TEMPLATE « LES DEUX BOÎTES / PLAN DE MONTAGE » -->
+        <article class="product-sheet sheet--webapp reveal" id="prod-webapp">
+          <div class="sheet__head">
+            <div>
+              <p class="sheet__kicker">02 · CODE SOURCE COMPLET</p>
+              <h3>Le Bundle d'Applications Web</h3>
+              <p class="sheet__original">Nom d'origine : Web Application Bundle</p>
+            </div>
+            <div class="sheet__price-badge sheet__price-badge--blue"><span>PAIEMENT UNIQUE</span><strong>4 000 FCFA</strong></div>
+          </div>
+          <div class="sheet__wa-art">
+            <img src="assets/img/products/web-application-bundle.svg" alt="Deux boîtes numérotées Partie 1 et Partie 2 reliées ensemble, avec un guide pas à pas pour installer et lancer l'application" width="800" height="560" loading="lazy">
+          </div>
+          <div class="sheet__wa-boxes">
+            <div class="wa-box">
+              <span>PARTIE 1</span>
+              <b>Le moteur de l'application</b>
+              <p>Tout le code de la partie visible et de la partie cachée qui range les informations.</p>
+            </div>
+            <div class="wa-box wa-box--orange">
+              <span>PARTIE 2</span>
+              <b>Les accessoires</b>
+              <p>Les fichiers de design, les réglages et les ressources qui habillent l'application.</p>
+            </div>
+          </div>
+          <div class="sheet__wa-steps"><span>1. Installer</span><b>→</b><span>2. Faire démarrer</span><b>→</b><span>3. Modifier à ton goût</span></div>
+          <div class="sheet__desc">
+            <p class="sheet__desc-label">En clair, c'est quoi ?</p>
+            <p>Ce produit te donne le code complet d'une vraie application web, livré en deux boîtes. La boîte numéro 1 contient le moteur : ce que le visiteur voit, et la partie cachée qui range les informations. La boîte numéro 2 contient les accessoires : les images, les réglages et les fichiers de design.</p>
+            <p>Un guide explique étape par étape comment installer le projet sur ton ordinateur, le faire démarrer, puis changer les textes et les couleurs pour en faire ton application. Même si c'est ta première fois, tu sais par où commencer.</p>
+            <button class="btn btn-dark btn-lg js-order" type="button" data-product="web-app-bundle">Acheter <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></button>
+          </div>
+        </article>
+
+        <!-- 03 · TEMPLATE DE LANDING PAGE PREMIUM — TEMPLATE « LA VITRINE / PAGE DE VENTE » -->
+        <article class="product-sheet sheet--landing reveal" id="prod-landing">
+          <div class="sheet__landing-top">
+            <div class="sheet__landing-copy">
+              <p class="sheet__kicker">03 · PAGES DE VENTE</p>
+              <h3>Template de Landing Page Premium</h3>
+              <p class="sheet__original">Nom d'origine : Premium Landing Page Template</p>
+              <div class="sheet__price-badge sheet__price-badge--dark"><span>PAIEMENT UNIQUE</span><strong>3 500 FCFA</strong></div>
+            </div>
+            <div class="sheet__landing-art">
+              <img src="assets/img/products/landing-page.svg" alt="Un navigateur montrant une page de vente avec un bouton Acheter, une liste de vérification et le badge 30+ modèles" width="800" height="560" loading="lazy">
+            </div>
+          </div>
+          <div class="sheet__landing-options">
+            <span><svg><use href="#i-check"/></svg> Plus de 30 modèles</span>
+            <span><svg><use href="#i-check"/></svg> Listes de vérification</span>
+            <span><svg><use href="#i-check"/></svg> Page de paiement</span>
+            <span><svg><use href="#i-check"/></svg> Extensions WordPress</span>
+          </div>
+          <div class="sheet__desc">
+            <p class="sheet__desc-label">En clair, c'est quoi ?</p>
+            <p>Une page de vente, c'est une page toute simple qui présente une offre et invite les gens à cliquer sur un bouton pour acheter ou s'inscrire. Ici, tu reçois plus de 30 modèles déjà dessinés : tu choisis celui que tu aimes, tu mets ton titre, tes photos et ton prix, et ta page est prête.</p>
+            <p>Tu as aussi des listes pour vérifier que tu n'as rien oublié, un modèle de page de paiement et des extensions pour WordPress. C'est comme recevoir des cahiers tout prêts où il ne reste qu'à écrire ton nom.</p>
+            <button class="btn btn-dark btn-lg js-order" type="button" data-product="landing-page">Acheter <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></button>
+          </div>
+        </article>
+
+        <!-- 04 · TEMPLATE DE DESIGN DE SITE WEB PREMIUM — TEMPLATE « LE STUDIO DE DESIGN / GALERIE » -->
+        <article class="product-sheet sheet--website reveal" id="prod-website">
+          <div class="sheet__swatches" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="sheet__website-grid">
+            <div class="sheet__website-copy">
+              <p class="sheet__kicker">04 · KITS DE DESIGN COMPLETS</p>
+              <h3>Template de Design de Site Web Premium</h3>
+              <p class="sheet__original">Nom d'origine : Premium Website Design Template</p>
+              <div class="sheet__price-badge sheet__price-badge--orange"><span>PAIEMENT UNIQUE</span><strong>4 500 FCFA</strong></div>
+            </div>
+            <div class="sheet__website-art">
+              <img src="assets/img/products/website-design.svg" alt="Une table de designer avec un modèle de site, une palette de couleurs, un crayon et un badge tutoriels inclus" width="800" height="560" loading="lazy">
+            </div>
+          </div>
+          <div class="sheet__website-kits">
+            <div><span>01</span><b>Kit Library</b><small>6,1 Mo · éléments graphiques</small></div>
+            <div><span>02</span><b>Template Kits</b><small>1,37 Go · modèles de sites</small></div>
+            <div><span>03</span><b>Tutoriels</b><small>1,95 Go · vidéos pas à pas</small></div>
+          </div>
+          <div class="sheet__desc">
+            <p class="sheet__desc-label">En clair, c'est quoi ?</p>
+            <p>C'est une grande bibliothèque pour créer de beaux sites web. Elle rassemble des modèles de pages complets, une collection d'éléments graphiques et des vidéos qui montrent comment tout assembler.</p>
+            <p>Tu choisis un style, tu prends les pages qui te plaisent, puis tu suis les tutoriels pour les modifier. C'est comme avoir un jeu de construction avec un professeur qui t'explique chaque étape, à ton rythme.</p>
+            <button class="btn btn-dark btn-lg js-order" type="button" data-product="website-design">Acheter <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></button>
+          </div>
+        </article>
+
+        <!-- 05 · BUNDLE D'E-BOOKS DE PROGRAMMATION — TEMPLATE « LA BIBLIOTHÈQUE / LIVRE OUVERT » -->
+        <article class="product-sheet sheet--ebooks reveal" id="prod-ebooks">
+          <div class="sheet__ebooks-band">
+            <p class="sheet__kicker">05 · APPRENDRE À SON RYTHME</p>
+            <h3>Bundle d'E-books de Programmation</h3>
+            <p class="sheet__original">Nom d'origine : Coading Ebooks Bundle</p>
+          </div>
+          <div class="sheet__ebooks-body">
+            <div class="sheet__ebooks-art">
+              <img src="assets/img/products/ebooks.svg" alt="Une pile de livres numériques de programmation avec du code, un signet et une ampoule d'idée" width="800" height="560" loading="lazy">
+            </div>
+            <div class="sheet__ebooks-side">
+              <div class="sheet__price-badge sheet__price-badge--yellow"><span>PAIEMENT UNIQUE</span><strong>2 500 FCFA</strong></div>
+              <ol class="ebook-steps">
+                <li><b>1</b> Tu lis une petite partie</li>
+                <li><b>2</b> Tu testes l'exemple</li>
+                <li><b>3</b> Tu continues à ton rythme</li>
+              </ol>
+            </div>
+          </div>
+          <div class="sheet__desc">
+            <p class="sheet__desc-label">En clair, c'est quoi ?</p>
+            <p>Ce sont des livres sur l'ordinateur qui expliquent la programmation avec des mots simples et des exemples à essayer. Tu lis une petite partie, tu tapes le code montré, tu vois ce qui se passe, puis tu continues.</p>
+            <p>Tu peux les ouvrir sur un téléphone, une tablette ou un ordinateur, dans l'ordre que tu veux. Si tu as oublié comment faire quelque chose, tu reviens à la bonne page : c'est comme avoir un professeur patient toujours avec toi.</p>
+            <button class="btn btn-dark btn-lg js-order" type="button" data-product="ebooks-bundle">Acheter <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></button>
+          </div>
+        </article>
+
+        <!-- ===== 53 FORMATIONS + 4 BONUS (GÉNÉRÉS PAR JS) ===== -->
+        <div class="formations-block" id="formations">
+          <header class="section-head section-head--center reveal">
+            <p class="eyebrow eyebrow--center"><i></i> 53 FORMATIONS &amp; 4 BONUS</p>
+            <h2>Apprends ce que tu veux,<br><span class="orange">à ton rythme et à l'unité.</span></h2>
+            <p class="section-sub">IA, marketing, 3D, montage vidéo, sites web, informatique, business… Choisis une catégorie ou parcours les 57 fiches. Chaque formation s'achète seule, en paiement unique.</p>
+          </header>
+          <div class="filter-chips reveal" id="courseFilters" role="group" aria-label="Filtrer les formations"></div>
+          <p class="filter-status" id="courseFilterStatus" aria-live="polite">57 fiches affichées</p>
+          <div class="course-sheets" id="courseSheets"></div>
+        </div>
+
+        <div class="catalogue__foot reveal">
+          <p><strong>62 produits indépendants.</strong> Tu choisis celui qui règle ton besoin du moment, tu paies une seule fois, tu reçois les fichiers et tu les gardes. Aucun abonnement, aucun frais caché.</p>
+          <a class="btn btn-dark" href="https://wa.me/22664951815?text=Bonjour%20Kevin%2C%20je%20ne%20sais%20pas%20quel%20produit%20choisir.%20Voici%20mon%20besoin%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-whatsapp"/></svg> Demander conseil à Kevin</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="footer__logo" href="index.html" aria-label="KAMIKAGE — accueil">
+          <span class="footer__logo-mark"><img src="assets/img/logo-eye.webp" alt="" width="48" height="48"></span>
+          <span>KAMIKAGE<small>produits digitaux</small></span>
+        </a>
+        <p>KAMIKAGE conçoit des produits digitaux prêts à l'emploi pour les développeurs, les créateurs de sites et les entrepreneurs en Afrique. Des fichiers propres, expliqués simplement, à adapter et à livrer.</p>
+        <span class="footer__badge"><i></i> Conçu au Burkina Faso · Pensé pour l'Afrique</span>
+      </div>
+
+      <div class="footer__col">
+        <h3>ME CONTACTER</h3>
+        <ul class="footer__contact">
+          <li><span><svg><use href="#i-whatsapp"/></svg></span><div><small>WhatsApp</small><a href="https://wa.me/22664951815?text=Bonjour%20Kevin%2C%20je%20viens%20du%20site%20KAMIKAGE." target="_blank" rel="noopener">+226 64 95 18 15</a></div></li>
+          <li><span><svg><use href="#i-mail"/></svg></span><div><small>E-mail</small><a href="mailto:sangarekevin001@gmail.com">sangarekevin001@gmail.com</a></div></li>
+          <li><span><svg><use href="#i-pin"/></svg></span><div><small>Fondateur</small><strong>Kevin SANGARE</strong></div></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>LES PRODUITS</h3>
+        <ul class="footer__links">
+          <li><a href="produits.html#prod-developer">Bundle Développeur Illimité <span>5 000 F</span></a></li>
+          <li><a href="produits.html#prod-webapp">Bundle d'Applications Web <span>4 000 F</span></a></li>
+          <li><a href="produits.html#prod-landing">Landing Page Premium <span>3 500 F</span></a></li>
+          <li><a href="produits.html#prod-website">Design de Site Web Premium <span>4 500 F</span></a></li>
+          <li><a href="produits.html#prod-ebooks">E-books de Programmation <span>2 500 F</span></a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>INFORMATIONS</h3>
+        <ul class="footer__links footer__links--plain">
+          <li><a href="portefolio.html">Mon portfolio</a></li>
+          <li><a href="index.html#faq">Questions fréquentes</a></li>
+          <li><a href="index.html#comparatif">Comparer les options</a></li>
+          <li><a href="index.html#guides">Ressources gratuites</a></li>
+          <li><button type="button" data-legal="conditions">Conditions de vente</button></li>
+          <li><button type="button" data-legal="confidentialite">Confidentialité</button></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <span>© 2026 KAMIKAGE — Kevin SANGARE. Tous droits réservés.</span>
+      <div>
+        <button type="button" data-legal="mentions">Mentions légales</button>
+        <button type="button" data-legal="confidentialite">Confidentialité</button>
+        <button type="button" data-legal="conditions">Conditions</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== BARRE D'OFFRE COLLANTE ===== -->
+  <div class="offer-bar" id="offerBar" aria-hidden="true">
+    <div class="offer-bar__inner">
+      <div class="offer-bar__info">
+        <strong>Produits dès 1 500 F</strong>
+        <span>62 produits indépendants · paiement unique · pas d'abonnement</span>
+      </div>
+      <div class="offer-bar__price"><span class="from">dès</span><strong>1 500 F</strong></div>
+      <a class="btn btn-yellow" href="#produits" tabindex="-1">Voir les produits <span class="btn__dot btn__dot--dark"><svg><use href="#i-arrow"/></svg></span></a>
+    </div>
+  </div>
+
+  <!-- ===== MODALE DE COMMANDE ===== -->
+  <dialog class="modal" id="orderModal" aria-labelledby="orderTitle">
+    <div class="modal__card">
+      <button class="modal__close" type="button" data-modal-close aria-label="Fermer"><svg><use href="#i-close"/></svg></button>
+
+      <aside class="order-summary">
+        <p class="eyebrow eyebrow--light"><i></i> PAIEMENT CHARIOW</p>
+        <div class="order-product">
+          <span class="order-product__mark"><img src="assets/img/logo-eye.webp" alt=""></span>
+          <div><strong id="summaryName">Bundle Développeur Illimité</strong><span id="summaryMeta">Plus de 1 500 fichiers · code, modèles et outils</span></div>
+        </div>
+        <ul class="order-includes" id="summaryIncludes">
+          <li><svg><use href="#i-check"/></svg> Plus de 1 500 fichiers et ressources</li>
+          <li><svg><use href="#i-check"/></svg> Modèles de pages et morceaux de code</li>
+          <li><svg><use href="#i-check"/></svg> Dossiers rangés par thème</li>
+          <li><svg><use href="#i-check"/></svg> Mises à jour du produit incluses</li>
+          <li><svg><use href="#i-check"/></svg> Licence commerciale</li>
+          <li><svg><use href="#i-check"/></svg> Support WhatsApp de Kevin</li>
+        </ul>
+        <div class="order-total">
+          <span>Total à payer</span>
+          <div><strong id="summaryPrice">5 000 FCFA</strong> <span id="summaryOld"></span></div>
+        </div>
+        <p class="order-summary__note">Paiement unique et sécurisé via Chariow (Axa Zara). Fonds crédités directement sur la boutique Chariow KAMIKAGE. Livraison automatique uniquement après paiement confirmé.</p>
+      </aside>
+
+      <div class="order-main">
+        <span class="modal__kicker" id="orderStatusPill">Activation Chariow en cours</span>
+        <h2 id="orderTitle">Paiement sécurisé Chariow</h2>
+        <p class="modal__lead" id="orderLead">Le paiement se fait directement sur le module officiel Chariow, sans quitter la page.</p>
+
+        <div class="field">
+          <label for="orderProduct">Produit à acheter</label>
+          <select id="orderProduct" name="product"></select>
+        </div>
+
+        <div class="chariow-pay-box" id="chariowPayBox">
+          <div class="chariow-pay-box__brand">
+            <strong>chariow</strong>
+            <span>Paiement officiel · Mobile Money &amp; cartes bancaires</span>
+          </div>
+          <button class="btn btn-dark btn-block btn-lg" type="button" id="orderPayBtn">Payer <span class="btn__dot btn__dot--yellow"><svg><use href="#i-arrow"/></svg></span></button>
+          <p class="form-note"><svg><use href="#i-lock"/></svg> Sans quitter le site. Aucun lien de ressource n'est donné avant paiement confirmé.</p>
+        </div>
+
+        <div class="chariow-pending" id="orderPendingBox">
+          <p><strong>Ce produit arrive très bientôt sur le paiement automatique Chariow.</strong> Nous connectons chaque fiche à son produit officiel sur Chariow pour que la livraison se fasse automatiquement après paiement.</p>
+          <button class="btn btn-outline btn-block" type="button" id="orderTryTestBtn">Payer via Chariow : ChatGPT de A à Z — 3 000 F</button>
+        </div>
+
+        <ul class="chariow-trust-list">
+          <li><svg><use href="#i-shield"/></svg> Moyens de paiement proposés selon ton pays par Chariow</li>
+          <li><svg><use href="#i-check"/></svg> Reçu de commande et accès retrouvables dans ton espace client Chariow</li>
+          <li><svg><use href="#i-lock"/></svg> Le lien privé des ressources ne s'affiche qu'après paiement validé</li>
+        </ul>
+        <div class="chariow-links-row">
+          <a class="link-btn" id="orderSupportWa" href="https://wa.me/22664951815" target="_blank" rel="noopener">Une question ? Écrire à Kevin sur WhatsApp</a>
+          <a class="link-btn link-btn--muted" href="https://digittools.mychariow.shop" target="_blank" rel="noopener">Boutique Chariow</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===== MODALE LÉGALE ===== -->
+  <dialog class="modal modal--legal" id="legalModal" aria-labelledby="legalTitle">
+    <div class="legal-card">
+      <button class="modal__close" type="button" data-legal-close aria-label="Fermer"><svg><use href="#i-close"/></svg></button>
+      <span class="modal__kicker">KAMIKAGE · Informations</span>
+      <h2 id="legalTitle">Mentions légales</h2>
+      <div class="legal-content" id="legalContent"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div style="padding:24px;text-align:center;background:#ffd21f;color:#0c0c0d;font-weight:700">
+      Active JavaScript pour commander. Tu peux aussi écrire à sangarekevin001@gmail.com ou sur WhatsApp au +226 64 95 18 15.
+    </div>
+  </noscript>
+
+  <script src="assets/js/courses.js"></script>
+  <script src="assets/js/chariow.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/share.js"></script>
+</body>
+</html>

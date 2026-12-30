@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Illustration : deux grandes boîtes numérotées Partie 1 et Partie 2 reliées, avec un guide pas à pas">
+  <defs>
+    <pattern id="waGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#0c0c0d" stroke-width="1" opacity=".09"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="560" rx="28" fill="#dcecf7"/>
+  <rect width="800" height="560" rx="28" fill="url(#waGrid)"/>
+  <circle cx="690" cy="90" r="60" fill="#ffd21f" stroke="#0c0c0d" stroke-width="3"/>
+  <ellipse cx="400" cy="495" rx="300" ry="20" fill="#0c0c0d" opacity=".1"/>
+
+  <!-- PARTIE 1 : code -->
+  <g transform="translate(86 150)">
+    <rect x="0" y="0" width="282" height="280" rx="22" fill="#0c0c0d"/>
+    <rect x="14" y="14" width="254" height="252" rx="14" fill="#1b1d22"/>
+    <circle cx="34" cy="34" r="5" fill="#e6502c"/><circle cx="50" cy="34" r="5" fill="#ffd21f"/><circle cx="66" cy="34" r="5" fill="#dcecf7"/>
+    <text x="215" y="39" fill="#9aa0aa" font-family="monospace" font-size="11">app.js</text>
+    <rect x="32" y="62" width="88" height="9" rx="4" fill="#ffd21f"/>
+    <rect x="32" y="84" width="180" height="9" rx="4" fill="#dcecf7"/>
+    <rect x="48" y="106" width="130" height="9" rx="4" fill="#e6502c"/>
+    <rect x="48" y="128" width="164" height="9" rx="4" fill="#f9e4d3"/>
+    <rect x="32" y="150" width="112" height="9" rx="4" fill="#ffd21f"/>
+    <rect x="32" y="182" width="150" height="9" rx="4" fill="#dcecf7"/>
+    <rect x="32" y="204" width="96" height="9" rx="4" fill="#e6502c"/>
+    <rect x="32" y="228" width="200" height="18" rx="9" fill="#ffd21f"/>
+    <text x="132" y="241" text-anchor="middle" fill="#0c0c0d" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="10" letter-spacing="1">CODE SOURCE COMPLET</text>
+  </g>
+  <g transform="translate(86 110)">
+    <rect x="0" y="0" width="132" height="44" rx="22" fill="#ffd21f" stroke="#0c0c0d" stroke-width="3.5"/>
+    <text x="66" y="29" text-anchor="middle" fill="#0c0c0d" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="16">PARTIE 1</text>
+  </g>
+
+  <!-- Flèche de liaison -->
+  <g>
+    <rect x="376" y="270" width="48" height="48" rx="24" fill="#0c0c0d"/>
+    <path d="M390 294h20m-7-7 7 7-7 7" fill="none" stroke="#ffd21f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- PARTIE 2 : assets / design -->
+  <g transform="translate(432 150)">
+    <rect x="0" y="0" width="282" height="280" rx="22" fill="#fbf5ed" stroke="#0c0c0d" stroke-width="4"/>
+    <rect x="24" y="56" width="108" height="84" rx="12" fill="#f9e4d3" stroke="#0c0c0d" stroke-width="3"/>
+    <circle cx="78" cy="98" r="24" fill="#e6502c" stroke="#0c0c0d" stroke-width="3"/>
+    <path d="M64 98l10 10 20-22" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="148" y="56" width="110" height="38" rx="10" fill="#ffd21f" stroke="#0c0c0d" stroke-width="3"/>
+    <rect x="148" y="102" width="110" height="38" rx="10" fill="#dcecf7" stroke="#0c0c0d" stroke-width="3"/>
+    <rect x="24" y="156" width="234" height="48" rx="12" fill="#0c0c0d"/>
+    <text x="141" y="186" text-anchor="middle" fill="#fff" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="13">DESIGN · RÉGLAGES · ASSETS</text>
+    <rect x="24" y="218" width="72" height="34" rx="10" fill="#e6502c" stroke="#0c0c0d" stroke-width="3"/>
+    <rect x="108" y="218" width="72" height="34" rx="10" fill="#ffd21f" stroke="#0c0c0d" stroke-width="3"/>
+    <rect x="192" y="218" width="66" height="34" rx="10" fill="#dcecf7" stroke="#0c0c0d" stroke-width="3"/>
+  </g>
+  <g transform="translate(432 110)">
+    <rect x="0" y="0" width="132" height="44" rx="22" fill="#e6502c" stroke="#0c0c0d" stroke-width="3.5"/>
+    <text x="66" y="29" text-anchor="middle" fill="#fff" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="16">PARTIE 2</text>
+  </g>
+
+  <!-- Bandeau guide en bas -->
+  <g transform="translate(180 452)">
+    <rect x="0" y="0" width="440" height="62" rx="18" fill="#0c0c0d"/>
+    <text x="26" y="38" fill="#ffd21f" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="15" letter-spacing="1">GUIDE PAS À PAS</text>
+    <text x="222" y="38" fill="#fff" font-family="Manrope, Arial, sans-serif" font-weight="700" font-size="13">Installer → Lancer → Adapter</text>
+  </g>
+</svg>

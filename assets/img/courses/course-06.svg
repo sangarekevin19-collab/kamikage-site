@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Illustration du produit 06">
+  <rect width="800" height="560" rx="28" fill="#f9e4d3"/>
+  <circle cx="255" cy="325" r="5" fill="#ffd21f" opacity=".35"/><circle cx="368" cy="414" r="6" fill="#e6502c" opacity=".35"/><circle cx="481" cy="73" r="7" fill="#ffd21f" opacity=".35"/><circle cx="594" cy="162" r="4" fill="#e6502c" opacity=".35"/><circle cx="707" cy="251" r="5" fill="#ffd21f" opacity=".35"/><circle cx="170" cy="340" r="6" fill="#e6502c" opacity=".35"/>
+  <path d="M60 430c30-70 90-90 150-60-20 70-80 95-150 60Z" fill="#ffd21f" stroke="#0c0c0d" stroke-width="3"/>
+  <g transform="translate(-28 0)"><path d="m393 118 132 74v148l-132 74-132-74V192Z" fill="#ffd21f" stroke="#0c0c0d" stroke-width="4" stroke-linejoin="round"/>
+          <path d="m261 192 132 74 132-74M393 266v148" fill="none" stroke="#0c0c0d" stroke-width="4" stroke-linejoin="round"/>
+          <circle cx="540" cy="140" r="18" fill="#e6502c" stroke="#0c0c0d" stroke-width="3"/>
+          <path d="m180 350 70-70 26 26-70 70Z" fill="#fff" stroke="#0c0c0d" stroke-width="3"/></g>
+  <g transform="rotate(-8 672 442)">
+    <circle cx="672" cy="442" r="66" fill="#0c0c0d"/>
+    <circle cx="672" cy="442" r="57" fill="none" stroke="#ffd21f" stroke-width="2.5" stroke-dasharray="6 6"/>
+    <text x="672" y="448" text-anchor="middle" fill="#ffd21f" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="30">06</text>
+  </g>
+  <rect x="42" y="468" width="220" height="44" rx="22" fill="#0c0c0d"/>
+  <text x="152" y="496" text-anchor="middle" fill="#ffd21f" font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="12" letter-spacing="2">KAMIKAGE · COURS</text>
+</svg>
